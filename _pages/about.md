@@ -137,7 +137,7 @@ My research interests include machine learning and data mining, with a particula
   <section class='service-column'>
     <h2>Conference PC Member / Reviewer</h2>
     <ul class='service-list'>
-      <li><em>ICML</em> (2025, 2026)</li>
+      <li><em>ICML</em> (2025, 2026, 2027)</li>
       <li><em>NeurIPS</em> (2024, 2025, 2026)</li>
       <li><em>ICLR</em> (2025, 2026)</li>
       <li><em>CVPR</em> (2024, 2025, 2026)</li>
