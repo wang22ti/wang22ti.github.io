@@ -2,6 +2,7 @@
   area: "Foundation Models"
   tags:
     - "LLM"
+    - "Metric Optimization"
 - id: 'Dressed in Authority: Practical Black-Box Jailbreaking of MLLMs via Visual Trust Bias'
   area: "Foundation Models"
   tags:
