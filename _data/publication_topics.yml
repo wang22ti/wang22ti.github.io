@@ -1,3 +1,7 @@
+- id: 'CurveK: Throughput-Curve Estimation for Batched Speculative Decoding'
+  area: "Foundation Models"
+  tags:
+    - "LLM"
 - id: 'Dressed in Authority: Practical Black-Box Jailbreaking of MLLMs via Visual Trust Bias'
   area: "Foundation Models"
   tags:

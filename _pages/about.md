@@ -219,6 +219,10 @@ My research interests include machine learning and data mining, with a particula
 
 **Zitai Wang**, Qianqian Xu, Cong Hua, Xi Chen, Zhiyong Yang, Xiaochun Cao, and Qingming Huang. Semantic Mismapping in Generalized Category Discovery: Evaluation and Mitigation. arXiv preprint arXiv:2610.39356, 2026. \| [\[PDF\]](https://arxiv.org/pdf/2610.39356)
 
+[CurveK: Throughput-Curve Estimation for Batched Speculative Decoding](https://arxiv.org/abs/2612.05252)
+
+Guanghui Wang, Ting Ma, Zhiyong Yang, **Zitai Wang**, Meizhen Liu, Jinfeng Li, Longtao Huang, Hui Xue, Haiwen Hong, Qianqian Xu, and Qingming Huang. CurveK: Throughput-Curve Estimation for Batched Speculative Decoding. arXiv preprint arXiv:2612.05252, 2026. \| [\[PDF\]](https://arxiv.org/pdf/2612.05252) \| [\[Code\]](https://github.com/Alibaba-VELLDEPTH/CurveK)
+
 [Dressed in Authority: Practical Black-Box Jailbreaking of MLLMs via Visual Trust Bias](https://arxiv.org/abs/2611.22292)
 
 Weihang Liu, Qianqian Xu, Yangbangyan Jiang, **Zitai Wang**, Zhipeng Yu, and Qingming Huang. Dressed in Authority: Practical Black-Box Jailbreaking of MLLMs via Visual Trust Bias. arXiv preprint arXiv:2611.22292, 2026. \| [\[PDF\]](https://arxiv.org/pdf/2611.22292)
