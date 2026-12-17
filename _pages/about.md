@@ -208,6 +208,7 @@ My research interests include machine learning and data mining, with a particula
 - [**Zhikang Xu (许志康)**](https://scholar.google.com/citations?user=wwY0uL0AAAAJ): CVPR 2026
 - [**Difu Feng (冯迪夫)**](https://scholar.google.com/citations?user=AUjc98YAAAAJ): AAAI 2026
 - [**Guanghui Wang (王广辉)**](https://ghwang-s.github.io/): ICLR 2027, ICML 2026, **ICML 2025 (Oral)**
+- **Yujie Zhong (钟玉杰)**: ICLR 2027
 
 \* Not co-authored with me.
 
