@@ -196,7 +196,7 @@ My research interests include machine learning and data mining, with a particula
 
 ### Ph.D. Students
 
-- [**Cong Hua (华聪)**](https://huacong.github.io/): ICML 2025, ICML 2024*（**中国科协青年科技人才培育工程博士生专项计划**）
+- [**Cong Hua (华聪)**](https://huacong.github.io/): ICLR 2027, ICML 2025, ICML 2024*（**中国科协青年科技人才培育工程博士生专项计划**）
 - [**Sicong Li (李斯骢)**](https://scongl.github.io/): NeurIPS 2026, ICML 2025
 - [**Shixi Qin (秦世熙)**](https://scholar.google.com/citations?user=CKEQ7ncAAAAJ): **ICML 2026 (Oral)**, ICML 2025*（国家奖学金）
 
@@ -207,7 +207,7 @@ My research interests include machine learning and data mining, with a particula
 - [**Benyuan Meng (孟本源)**](https://darkbblue.github.io/): CVPR 2026, **NeurIPS 2024 (Spotlight)**, NeurIPS 2024（毕业去向：中山大学 博士）
 - [**Zhikang Xu (许志康)**](https://scholar.google.com/citations?user=wwY0uL0AAAAJ): CVPR 2026
 - [**Difu Feng (冯迪夫)**](https://scholar.google.com/citations?user=AUjc98YAAAAJ): AAAI 2026
-- [**Guanghui Wang (王广辉)**](https://ghwang-s.github.io/): ICML 2026, **ICML 2025 (Oral)**
+- [**Guanghui Wang (王广辉)**](https://ghwang-s.github.io/): ICLR 2027, ICML 2026, **ICML 2025 (Oral)**
 
 \* Not co-authored with me.
 
