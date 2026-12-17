@@ -36,12 +36,13 @@ My research interests include machine learning and data mining, with a particula
 
 <div class='news-box' markdown='1'>
 
+- **<font color='#1f77b4'>2026.12</font>**: Three papers are accepted by **ICLR 2027**. 🎉🎉🎉
 - **<font color='#1f77b4'>2026.12</font>**: I serve as an **Area Chair** for **ACM MM 2027**. 🎉🎉🎉
 - **<font color='#1f77b4'>2026.09</font>**: One paper is accepted by **NeurIPS 2026**. 🎉🎉🎉
 - **<font color='#1f77b4'>2026.09</font>**: I serve as an **Area Chair** for **ICLR 2027**. 🎉🎉🎉
 - **<font color='#1f77b4'>2026.08</font>**: My doctoral dissertation receives a BSIG 2026 Outstanding Doctoral Dissertation Nomination (北京图象图形学学会优秀博士学位论文提名). 🎉🎉🎉
 - **<font color='#1f77b4'>2026.07</font>**: I serve as a **Forum Co-Chair** for the Large Model Evaluation Forum, CSIG Young Scientists Conference 2026 (大模型评测论坛，2026 CSIG 青年科学家会议). 🎉🎉🎉
-- **<font color='#1f77b4'>2026.06</font>**: My doctoral dissertation is selected as a **CAS Outstanding Doctoral Dissertation (中国科学院优秀博士学位论文)**. 🎉🎉🎉
+- *2026.06*: My doctoral dissertation is selected as a **CAS Outstanding Doctoral Dissertation (中国科学院优秀博士学位论文)**.
 - *2026.05*: Two papers are accepted by **ICML 2026**, including **<font color='red'>one Oral (0.69%)</font>**.
 - *2026.05*: Our team wins the **1st Place Award at the CVPR 2026 VizWiz Grand Challenge Workshop**.
 - *2026.02*: Two papers are accepted by **CVPR 2026**.
@@ -220,10 +221,6 @@ My research interests include machine learning and data mining, with a particula
 
 **Zitai Wang**, Qianqian Xu, Cong Hua, Xi Chen, Zhiyong Yang, Xiaochun Cao, and Qingming Huang. Semantic Mismapping in Generalized Category Discovery: Evaluation and Mitigation. arXiv preprint arXiv:2610.39356, 2026. \| [\[PDF\]](https://arxiv.org/pdf/2610.39356)
 
-[CurveK: Throughput-Curve Estimation for Batched Speculative Decoding](https://arxiv.org/abs/2612.05252)
-
-Guanghui Wang, Ting Ma, Zhiyong Yang, **Zitai Wang**, Meizhen Liu, Jinfeng Li, Longtao Huang, Hui Xue, Haiwen Hong, Qianqian Xu, and Qingming Huang. CurveK: Throughput-Curve Estimation for Batched Speculative Decoding. arXiv preprint arXiv:2612.05252, 2026. \| [\[PDF\]](https://arxiv.org/pdf/2612.05252) \| [\[Code\]](https://github.com/Alibaba-VELLDEPTH/CurveK)
-
 [Dressed in Authority: Practical Black-Box Jailbreaking of MLLMs via Visual Trust Bias](https://arxiv.org/abs/2611.22292)
 
 Weihang Liu, Qianqian Xu, Yangbangyan Jiang, **Zitai Wang**, Zhipeng Yu, and Qingming Huang. Dressed in Authority: Practical Black-Box Jailbreaking of MLLMs via Visual Trust Bias. arXiv preprint arXiv:2611.22292, 2026. \| [\[PDF\]](https://arxiv.org/pdf/2611.22292)
@@ -236,9 +233,19 @@ Zhiran Luo, Zhiyong Yang, **Zitai Wang**, Sicong Li, Qianqian Xu, and Qingming H
 
 Qifeng Lei, Zhiyong Yang, **Zitai Wang**, Shilong Bao, Linchao Zhang, Qianqian Xu, and Qingming Huang. UtilityBench: Measuring Language Model Utility When Errors Have Different Costs. arXiv preprint arXiv:2610.25924, 2026. \| [\[PDF\]](https://arxiv.org/pdf/2610.25924) \| [\[Code\]](https://github.com/LQF39466/UtilityBench) \| [\[Project Page\]](https://www.utility-bench.com)
 
+## 2027
+
 [Compare to Correct: Pairwise-Guided Logit Adjustment for LLM Test-Time Scaling](https://arxiv.org/abs/2610.18583)
 
-Cong Hua, Qianqian Xu, **Zitai Wang**, Zhiyong Yang, Shilong Bao, Linchao Zhang, and Qingming Huang. Compare to Correct: Pairwise-Guided Logit Adjustment for LLM Test-Time Scaling. arXiv preprint arXiv:2610.18583, 2026. \| [\[PDF\]](https://arxiv.org/pdf/2610.18583)
+Cong Hua, Qianqian Xu, **Zitai Wang**, Zhiyong Yang, Shilong Bao, Linchao Zhang, and Qingming Huang. Compare to Correct: Pairwise-Guided Logit Adjustment for LLM Test-Time Scaling. International Conference on Learning Representations (**ICLR**), 2027. (Accepted) \| [\[PDF\]](https://arxiv.org/pdf/2610.18583)
+
+[CurveK: Throughput-Curve Estimation for Batched Speculative Decoding](https://arxiv.org/abs/2612.05252)
+
+Guanghui Wang, Ting Ma, Zhiyong Yang, **Zitai Wang**, Meizhen Liu, Jinfeng Li, Longtao Huang, Hui Xue, Haiwen Hong, Qianqian Xu, and Qingming Huang. CurveK: Throughput-Curve Estimation for Batched Speculative Decoding. International Conference on Learning Representations (**ICLR**), 2027. (Accepted) \| [\[PDF\]](https://arxiv.org/pdf/2612.05252) \| [\[Code\]](https://github.com/Alibaba-VELLDEPTH/CurveK)
+
+[Learn Only What Helps: Task-Prioritized Distillation from Heterogeneous Teachers for 2D Molecular Property Prediction]()
+
+Yujie Zhong, Zhiyong Yang, Shilong Bao, **Zitai Wang**, Qianqian Xu, and Qingming Huang. Learn Only What Helps: Task-Prioritized Distillation from Heterogeneous Teachers for 2D Molecular Property Prediction. International Conference on Learning Representations (**ICLR**), 2027. (Accepted)
 
 ## 2026
 

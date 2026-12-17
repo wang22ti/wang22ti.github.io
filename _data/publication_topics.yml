@@ -1,3 +1,7 @@
+- id: 'Learn Only What Helps: Task-Prioritized Distillation from Heterogeneous Teachers for 2D Molecular Property Prediction'
+  area: "Machine Learning"
+  tags:
+    - "Knowledge Distillation"
 - id: 'CurveK: Throughput-Curve Estimation for Batched Speculative Decoding'
   area: "Foundation Models"
   tags:
