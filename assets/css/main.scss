@@ -567,6 +567,11 @@ $publication-tag-colors: (
     }
 }
 
+// Keep section targets clear of the fixed masthead on hash navigation.
+.page__content h1[id] {
+    scroll-margin-top: 4rem;
+}
+
 $scroll_offset : 2em;
 h1:before, .anchor:before {
     content: '';
