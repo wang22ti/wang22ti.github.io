@@ -21,14 +21,14 @@ redirect_from:
 
 Hi! I'm Zitai Wang (email: wangzitai@ict.ac.cn). I am currently a Postdoctoral Fellow at the Institute of Computing Technology, Chinese Academy of Sciences (ICT, CAS), advised by Prof. **[Qianqian Xu](https://qianqianxu010.github.io/)**. I received my Ph.D. from the Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS), under the supervision of Prof. **[Qingming Huang](https://qmhuang-ucas.github.io/)** (IEEE Fellow).
 
-My research interests include machine learning and data mining, with a particular focus on <a href="#-publications" class="research-filter-link publication-tag--metric-optimization" data-publication-tags="Metric Optimization">complex metric optimization</a>, <a href="#-publications" class="research-filter-link publication-tag--imbalanced-learning" data-publication-tags="Imbalanced Learning">imbalanced learning</a>, <a href="#-publications" class="research-filter-link publication-tag--open-world-learning" data-publication-tags="Open-World Learning">open-world learning</a>, and <a href="#-publications" class="research-filter-link publication-tag--llm" data-publication-tags="LLM,Knowledge Distillation,Diffusion Models,AI Safety">efficient and safe AI</a>. I have authored or co-authored over 20 papers published in top-tier international journals and conferences, including TPAMI, IJCV, ICML, NeurIPS, CVPR, AAAI, and ACM Multimedia.
+My research interests include machine learning and data mining, with a particular focus on <a href="#-publications" class="research-filter-link publication-tag--metric-optimization" data-publication-tags="Metric Optimization">complex metric optimization</a>, <a href="#-publications" class="research-filter-link publication-tag--imbalanced-learning" data-publication-tags="Imbalanced Learning">imbalanced learning</a>, <a href="#-publications" class="research-filter-link publication-tag--open-world-learning" data-publication-tags="Open-World Learning">open-world learning</a>, and <a href="#-publications" class="research-filter-link publication-tag--llm" data-publication-tags="LLM,Knowledge Distillation,Diffusion Models,AI Safety">efficient and safe AI</a>. I have authored or co-authored over 20 papers published in top-tier international journals and conferences, including TPAMI, IJCV, ICML, NeurIPS, CVPR, AAAI, and ACM Multimedia. I serve as an Area Chair for ICLR 2027 and ACM MM 2027.
 
 王子泰（邮箱：wangzitai@ict.ac.cn），中国科学院计算技术研究所博士后/特别研究助理（合作导师：**[许倩倩研究员](https://qianqianxu010.github.io/)**），博士毕业于中国科学院信息工程研究所（导师：**[黄庆明教授](https://qmhuang-ucas.github.io/)**）。研究方向为机器学习与数据挖掘，包括但不限于<a href="#-publications" class="research-filter-link publication-tag--metric-optimization" data-publication-tags="Metric Optimization">复杂指标优化</a>、<a href="#-publications" class="research-filter-link publication-tag--imbalanced-learning" data-publication-tags="Imbalanced Learning">不平衡学习</a>、<a href="#-publications" class="research-filter-link publication-tag--open-world-learning" data-publication-tags="Open-World Learning">开放域学习</a>、<a href="#-publications" class="research-filter-link publication-tag--llm" data-publication-tags="LLM,Knowledge Distillation,Diffusion Models,AI Safety">大模型高效学习与安全</a>。
 
 - 已在 CCF-A 类期刊/会议发表论文 20 余篇，其中 TPAMI/IJCV/ICML/NeurIPS/CVPR 论文 10 余篇，并有 **8 篇入选 Oral/Spotlight（2 篇 ICML Oral、3 篇 NeurIPS Spotlight、3 篇 ACM MM Oral）**，获 CVPR 国际竞赛冠军 2 项；
 - 入选**中国图像图形学会博士学位论文激励计划（CSIG 优博）**、**中国科学院优秀博士学位论文**、ACM 北京分会优秀博士学位论文奖、中国科学院院长优秀奖；
 - 获**博士后创新人才支持计划（博新计划）**、国家自然科学基金青年科学基金 C 类、北京市自然科学基金-海淀原始创新联合基金培育项目、中国科学院特别研究助理资助项目、中国博士后科学基金面上项目资助；
-- 担任 ICLR 领域主席，以及 TPAMI、ICML、NeurIPS 等 CCF-A 类期刊/会议审稿人；被评为 NeurIPS Top 审稿人。
+- 担任 ICLR、ACM MM 领域主席，以及 TPAMI、ICML、NeurIPS 等 CCF-A 类期刊/会议审稿人；被评为 NeurIPS Top 审稿人。
 
 # 📰 News
 
@@ -36,12 +36,13 @@ My research interests include machine learning and data mining, with a particula
 
 <div class='news-box' markdown='1'>
 
+- **<font color='#1f77b4'>2026.12</font>**: I serve as an **Area Chair** for **ACM MM 2027**. 🎉🎉🎉
 - **<font color='#1f77b4'>2026.09</font>**: One paper is accepted by **NeurIPS 2026**. 🎉🎉🎉
 - **<font color='#1f77b4'>2026.09</font>**: I serve as an **Area Chair** for **ICLR 2027**. 🎉🎉🎉
 - **<font color='#1f77b4'>2026.08</font>**: My doctoral dissertation receives a BSIG 2026 Outstanding Doctoral Dissertation Nomination (北京图象图形学学会优秀博士学位论文提名). 🎉🎉🎉
 - **<font color='#1f77b4'>2026.07</font>**: I serve as a **Forum Co-Chair** for the Large Model Evaluation Forum, CSIG Young Scientists Conference 2026 (大模型评测论坛，2026 CSIG 青年科学家会议). 🎉🎉🎉
 - **<font color='#1f77b4'>2026.06</font>**: My doctoral dissertation is selected as a **CAS Outstanding Doctoral Dissertation (中国科学院优秀博士学位论文)**. 🎉🎉🎉
-- **<font color='#1f77b4'>2026.05</font>**: Two papers are accepted by **ICML 2026**, including **<font color='red'>one Oral (0.69%)</font>**. 🎉🎉🎉
+- *2026.05*: Two papers are accepted by **ICML 2026**, including **<font color='red'>one Oral (0.69%)</font>**.
 - *2026.05*: Our team wins the **1st Place Award at the CVPR 2026 VizWiz Grand Challenge Workshop**.
 - *2026.02*: Two papers are accepted by **CVPR 2026**.
 - *2025.12*: One paper is accepted by **<font color='red'>IEEE TPAMI</font>**.
@@ -112,7 +113,7 @@ My research interests include machine learning and data mining, with a particula
 
 ## Conference / Forum Organization
 
-- **Area Chair:** ICLR 2027.
+- **Area Chair:** ICLR 2027 and ACM MM 2027.
 - **Forum Co-Chair:** Large Model Evaluation Forum, CSIG Young Scientists Conference 2026 (大模型评测论坛，2026 CSIG 青年科学家会议). [\[Page\]](https://mp.weixin.qq.com/s/eR_KDavDUuN2i8nOl3Rbig)
 
 <div class='service-grid'>
