@@ -25,7 +25,7 @@ My research interests include machine learning and data mining, with a particula
 
 王子泰（邮箱：wangzitai@ict.ac.cn），中国科学院计算技术研究所博士后/特别研究助理（合作导师：**[许倩倩研究员](https://qianqianxu010.github.io/)**），博士毕业于中国科学院信息工程研究所（导师：**[黄庆明教授](https://qmhuang-ucas.github.io/)**）。研究方向为机器学习与数据挖掘，包括但不限于<a href="#-publications" class="research-filter-link publication-tag--metric-optimization" data-publication-tags="Metric Optimization">复杂指标优化</a>、<a href="#-publications" class="research-filter-link publication-tag--imbalanced-learning" data-publication-tags="Imbalanced Learning">不平衡学习</a>、<a href="#-publications" class="research-filter-link publication-tag--open-world-learning" data-publication-tags="Open-World Learning">开放域学习</a>、<a href="#-publications" class="research-filter-link publication-tag--llm" data-publication-tags="LLM,Knowledge Distillation,Diffusion Models,AI Safety">大模型高效学习与安全</a>。
 
-- 已在国内外顶级期刊/会议发表或录用论文 28 篇，其中 TPAMI/IJCV/ICML/NeurIPS/ICLR/CVPR 论文 20 篇，并有 **8 篇入选 Oral/Spotlight（2 篇 ICML Oral、3 篇 NeurIPS Spotlight、3 篇 ACM MM Oral）**，获 CVPR 国际竞赛冠军 2 项；
+- 已在国内外顶级期刊/会议发表或录用论文 20 余篇，其中 TPAMI/IJCV/ICML/NeurIPS/ICLR/CVPR 论文 20 篇，并有 **8 篇入选 Oral/Spotlight（2 篇 ICML Oral、3 篇 NeurIPS Spotlight、3 篇 ACM MM Oral）**，获 CVPR 国际竞赛冠军 2 项；
 - 入选**中国图像图形学会博士学位论文激励计划（CSIG 优博）**、**中国科学院优秀博士学位论文**、ACM 北京分会优秀博士学位论文奖、中国科学院院长优秀奖；
 - 获**博士后创新人才支持计划（博新计划）**、国家自然科学基金青年科学基金 C 类、北京市自然科学基金-海淀原始创新联合基金培育项目、中国科学院特别研究助理资助项目、中国博士后科学基金面上项目资助；
 - 担任 ICLR、ACM MM 领域主席，以及 TPAMI、ICML、NeurIPS 等 CCF-A 类期刊/会议审稿人；被评为 NeurIPS Top 审稿人。
