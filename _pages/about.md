@@ -36,7 +36,7 @@ My research interests include machine learning and data mining, with a particula
 - **<font color='#1f77b4'>2026.12</font>**: I serve as an **Area Chair** for **ACM MM 2027**. 🎉🎉🎉
 - **<font color='#1f77b4'>2026.09</font>**: One paper is accepted by **NeurIPS 2026**. 🎉🎉🎉
 - **<font color='#1f77b4'>2026.09</font>**: I serve as an **Area Chair** for **ICLR 2027**. 🎉🎉🎉
-- **<font color='#1f77b4'>2026.08</font>**: My doctoral dissertation receives a BSIG 2026 Outstanding Doctoral Dissertation Nomination (北京图象图形学学会优秀博士学位论文提名). 🎉🎉🎉
+- **<font color='#1f77b4'>2026.08</font>**: My doctoral dissertation receives a BSIG 2026 Outstanding Doctoral Dissertation Nomination (北京图像图形学会优秀博士学位论文提名). 🎉🎉🎉
 - **<font color='#1f77b4'>2026.07</font>**: I serve as a **Forum Co-Chair** for the Large Model Evaluation Forum, CSIG Young Scientists Conference 2026 (大模型评测论坛，2026 CSIG 青年科学家会议). 🎉🎉🎉
 - *2026.06*: My doctoral dissertation is selected as a **CAS Outstanding Doctoral Dissertation (中国科学院优秀博士学位论文)**.
 - *2026.05*: Two papers are accepted by **ICML 2026**, including **<font color='red'>one Oral (0.69%)</font>**.
@@ -77,7 +77,7 @@ My research interests include machine learning and data mining, with a particula
 ## Honors & Awards
 
 - *2026* **CAS Outstanding Doctoral Dissertation (中国科学院优秀博士学位论文)** [\[Page\]](https://www.ucas.ac.cn/tz/cdc2f5a2675b47e6a65f5db29c19951f.htm)
-- *2026* BSIG 2026 Outstanding Doctoral Dissertation Nomination (北京图象图形学学会优秀博士学位论文提名) [\[Page\]](https://mp.weixin.qq.com/s/hNYxvd32mwEY8jbTfxvZOA)
+- *2026* BSIG 2026 Outstanding Doctoral Dissertation Nomination (北京图像图形学会优秀博士学位论文提名) [\[Page\]](https://mp.weixin.qq.com/s/hNYxvd32mwEY8jbTfxvZOA)
 - *2026* **1st Place Award at the CVPR 2026 VizWiz Grand Challenge Workshop (Grounding All Valid Answers Track)**
 - *2025* **CSIG Outstanding Doctoral Dissertation Award (中国图像图形学会优博)** [\[Page\]](https://www.csig.org.cn/21/202511/52973.html)
 - *2025* **ACM Beijing Doctoral Dissertation Award (ACM 北京分会优秀博士学位论文奖)** [\[Page\]](https://mp.weixin.qq.com/s/aMssSvLJLGxhW3cMKUI7bg)
@@ -192,7 +192,7 @@ My research interests include machine learning and data mining, with a particula
 
 ### Master's Students
 
-- [**Yuchen Sun (孙宇辰)**](https://scholar.google.com/citations?user=2qt1xn4AAAAJ): AAAI 2025, **ACM MM 2023 (Oral)**, 计算机学报（**中国图像图形学会优硕**、北京图象图形学学会优硕，毕业去向：京东）
+- [**Yuchen Sun (孙宇辰)**](https://scholar.google.com/citations?user=2qt1xn4AAAAJ): AAAI 2025, **ACM MM 2023 (Oral)**, 计算机学报（**中国图像图形学会优硕**、北京图像图形学会优硕，毕业去向：京东）
 - [**Junwei He (何俊伟)**](https://jweihe.github.io/): ACM MM 2024, AAAI 2024（国家奖学金，毕业去向：字节跳动）
 - [**Benyuan Meng (孟本源)**](https://darkbblue.github.io/): CVPR 2026, **NeurIPS 2024 (Spotlight)**, NeurIPS 2024（毕业去向：中山大学 博士）
 - [**Zhikang Xu (许志康)**](https://scholar.google.com/citations?user=wwY0uL0AAAAJ): CVPR 2026
