@@ -20,7 +20,7 @@ unless publications
 end
 
 homepage_ids = publications.each_line.filter_map do |line|
-  match = line.match(/^\[(.+)\]\(https?:\/\/.+\)\s*$/)
+  match = line.match(/^\[(.+)\]\((?:https?:\/\/.+)?\)\s*$/)
   normalize_id(match[1]) if match
 end
 

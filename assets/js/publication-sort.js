@@ -389,6 +389,8 @@
     document.querySelectorAll("[data-publication-tags]").forEach(function (link) {
       link.addEventListener("click", function (event) {
         event.preventDefault();
+        // Prevent the theme's smooth-scroll handler from overriding the header offset.
+        event.stopImmediatePropagation();
 
         selectedFilters.topic = link
           .getAttribute("data-publication-tags")
@@ -404,8 +406,8 @@
         if (window.history && window.history.replaceState) {
           window.history.replaceState(null, "", "#-publications");
         }
-        anchor.scrollIntoView({ behavior: "smooth", block: "start" });
-      });
+        header.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, true);
     });
 
     document.addEventListener("click", function (event) {

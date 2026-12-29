@@ -131,8 +131,42 @@
 
 }
 
+// Keep the navigation and reading column aligned on wide screens.
+@include breakpoint($x-large) {
+    #main, .masthead__inner-wrap {
+        max-width: 1200px;
+    }
+}
+
+.page__content {
+    > p, > ul {
+        line-height: 1.65;
+        text-wrap: pretty;
+
+        @include breakpoint($large) {
+            font-size: 16px;
+        }
+    }
+
+    > p {
+        margin-bottom: 0.8em;
+    }
+
+    > ul {
+        padding-left: 1.45em;
+
+        > li {
+            margin-bottom: 0.65em;
+        }
+    }
+
+    > h1:not(#about-me), .publication-header {
+        margin-top: 2rem;
+    }
+}
+
 .news-box {
-    max-height: 14rem;
+    max-height: 17rem;
     overflow-y: auto;
     margin: 0.5em 0 1.5em 0;
     padding: 0.75em 1em;
@@ -142,12 +176,33 @@
 
     ul {
         margin: 0;
-        padding-left: 1.2em;
+        padding-left: 0;
+        list-style: none;
     }
 
     li {
-        margin: 0.35em 0;
+        line-height: 1.6;
+        padding-left: 4.55em;
+        text-indent: -4.55em;
+
+        // Both highlighted and older dates use the same column.
+        > :first-child {
+            display: inline-block;
+            width: 4em;
+            text-align: right;
+            text-indent: 0;
+            white-space: nowrap;
+            font-variant-numeric: tabular-nums;
+        }
+
+        &:last-child {
+            margin-bottom: 0;
+        }
     }
+}
+
+html[data-theme="dark"] .news-box li > strong:first-child font {
+    color: #79b8ff;
 }
 
 .service-grid {
@@ -166,8 +221,8 @@
     }
 
     .service-list li {
-        margin: 0.25em 0;
-        line-height: 1.45;
+        margin: 0.45em 0;
+        line-height: 1.6;
     }
 }
 
@@ -185,7 +240,7 @@
 .people-grid ul {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr));
-    gap: 0.25em 1.25em;
+    gap: 0.55em 1.25em;
     margin: 0;
     padding-left: 0;
     list-style: none;
@@ -197,6 +252,7 @@
 }
 
 .publication-header {
+    scroll-margin-top: 4.5rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -453,18 +509,32 @@
 }
 
 .publication-item {
-    margin-bottom: 1em;
+    margin-bottom: 1.15em;
 
-    p {
-        margin-bottom: 0.45em;
+    & + & {
+        padding-top: 1.15em;
+        border-top: 1px solid rgba(128, 138, 150, 0.22);
     }
 
     > p:first-child {
-        margin-bottom: 0.45em;
+        margin-bottom: 0.35em;
+        line-height: 1.45;
+
+        > a {
+            font-size: 1.1em;
+            font-weight: 700;
+            text-decoration: none;
+
+            &:hover, &:focus-visible {
+                text-decoration: underline;
+            }
+        }
     }
 
-    p:last-child {
+    > p:last-child {
         margin-bottom: 0;
+        line-height: 1.65;
+        text-wrap: pretty;
     }
 }
 
@@ -516,10 +586,12 @@ $publication-tag-colors: (
 .research-filter-link {
     background: transparent;
     font-weight: 700;
+    text-underline-offset: 0.16em;
+    white-space: nowrap;
 }
 
 
-@media (max-width: 480px) {
+@media (max-width: 520px) {
     .publication-header {
         gap: 0.35em;
     }
