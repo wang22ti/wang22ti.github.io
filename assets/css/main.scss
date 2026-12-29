@@ -34,6 +34,7 @@
 @import "archive";
 @import "sidebar";
 @import "dark-mode";
+@import "publication-export";
 
 @import "vendor/font-awesome/fontawesome";
 @import "vendor/font-awesome/solid";
@@ -131,6 +132,72 @@
 
 }
 
+// Stack the contact links below the affiliation in the single-column layout.
+@include breakpoint(max-width ($large - 1px)) {
+    .profile_box {
+        display: grid;
+        grid-template-columns: 75px minmax(0, 1fr);
+        column-gap: 0.9rem;
+        row-gap: 0.25rem;
+    }
+
+    .profile_box > .author__avatar {
+        grid-row: 1 / 3;
+        align-self: center;
+    }
+
+    .author__content {
+        padding-left: 0;
+    }
+
+    .author__bio {
+        text-wrap: balance;
+    }
+
+    .author__urls-wrapper {
+        display: block;
+        margin: 0;
+    }
+
+    .author__urls_sm {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+        margin-left: -0.45rem;
+        padding: 0;
+        font-size: 1.3rem;
+
+        a {
+            display: grid;
+            place-items: center;
+            width: 2.5rem;
+            height: 2.5rem;
+        }
+    }
+}
+
+.greedy-nav a:focus:not(:focus-visible),
+.news-toggle:focus:not(:focus-visible),
+.publication-bibtex button:focus:not(:focus-visible) {
+    outline: none;
+}
+
+// The first link is now a section like the rest, not a site name.
+.greedy-nav .visible-links .masthead__menu-item:first-child {
+    font-weight: inherit;
+}
+
+.greedy-nav a[aria-current="location"] {
+    color: #22699e;
+    html[data-theme="dark"] & { color: #91c8ff; }
+}
+
+.greedy-nav .visible-links a[aria-current="location"]::before {
+    height: 2px;
+    background: currentColor;
+    transform: scaleX(1);
+}
+
 // Keep the navigation and reading column aligned on wide screens.
 @include breakpoint($x-large) {
     #main, .masthead__inner-wrap {
@@ -201,6 +268,59 @@
     }
 }
 
+.news-toggle {
+    display: none;
+}
+
+@media (max-width: 767px) {
+    .news-box.is-collapsible {
+        max-height: none;
+        overflow: visible;
+        padding: 0.75em 0.8em 0;
+
+        li {
+            text-wrap: pretty;
+        }
+
+        &:not(.is-expanded) > ul > li:nth-child(n+7) {
+            display: none;
+        }
+
+        .news-toggle {
+            display: block;
+            width: 100%;
+            border: 0;
+            border-top: 1px solid rgba(128, 138, 150, 0.25);
+            padding: 0.75em;
+            margin-top: 0.75em;
+            background: transparent;
+            font: inherit;
+            font-size: 0.92em;
+            font-weight: 600;
+            color: #22699e;
+            cursor: pointer;
+
+            &::after {
+                content: "";
+                display: inline-block;
+                margin: 0 0 0.16em 0.6em;
+                width: 0.46em;
+                height: 0.46em;
+                border: solid currentColor;
+                border-width: 0 1.5px 1.5px 0;
+                transform: rotate(45deg);
+            }
+
+            &[aria-expanded="true"]::after {
+                transform: rotate(225deg);
+                margin-bottom: -0.06em;
+            }
+
+            html[data-theme="dark"] & { color: #91c8ff; }
+        }
+    }
+}
+
 html[data-theme="dark"] .news-box li > strong:first-child font {
     color: #79b8ff;
 }
@@ -260,28 +380,33 @@ html[data-theme="dark"] .news-box li > strong:first-child font {
     }
 
     .student-list {
-        grid-template-columns: 11.75em max-content;
+        grid-template-columns: 11.75em minmax(0, 1fr);
         gap: 0.7em 1em;
         font-size: 0.9375rem;
         white-space: nowrap;
-        overflow-x: auto;
-        scrollbar-width: thin;
 
         @include breakpoint($x-large) {
             font-size: 1rem;
         }
 
-        // The edge shadow disappears when the last column is fully visible.
-        --list-bg: #fff;
-        background:
-            linear-gradient(var(--list-bg), var(--list-bg)) right / 14px 100% no-repeat local,
-            linear-gradient(to left, rgba(100, 122, 148, 0.2), transparent) right / 12px 100% no-repeat scroll;
+        // Only the overflowing result scrolls. Names and shorter rows stay in place.
+        dd {
+            overflow-x: auto;
+            scrollbar-width: thin;
+            --list-bg: #fff;
+            background:
+                linear-gradient(var(--list-bg), var(--list-bg)) left / 14px 100% no-repeat local,
+                linear-gradient(var(--list-bg), var(--list-bg)) right / 14px 100% no-repeat local,
+                linear-gradient(to right, rgba(100, 122, 148, 0.2), transparent) left / 12px 100% no-repeat scroll,
+                linear-gradient(to left, rgba(100, 122, 148, 0.2), transparent) right / 12px 100% no-repeat scroll;
 
-        html[data-theme="dark"] & {
-            --list-bg: #17191c;
+            html[data-theme="dark"] & {
+                --list-bg: #17191c;
+            }
         }
 
         span[lang="zh"] {
+            max-width: none;
             font-size: 0.9em;
             text-wrap: nowrap;
         }
@@ -346,7 +471,14 @@ html[data-theme="dark"] .news-box li > strong:first-child font {
     line-height: 1.45;
 }
 
+@media (max-width: 480px) {
+    .greedy-nav .visible-links a {
+        margin: 0 0.6rem;
+    }
+}
+
 .publication-header {
+    flex-wrap: wrap;
     scroll-margin-top: 4.5rem;
     display: flex;
     align-items: center;
@@ -532,6 +664,10 @@ html[data-theme="dark"] .news-box li > strong:first-child font {
     font-weight: 700;
 }
 
+html[data-theme="dark"] .publication-filter__clear {
+    color: #79b8ff;
+}
+
 .publication-filter__clear {
     margin: 0;
     padding: 0.15em 0.25em;
@@ -601,6 +737,106 @@ html[data-theme="dark"] .news-box li > strong:first-child font {
     font-weight: 600;
     line-height: 1.45;
     white-space: nowrap;
+}
+
+.publication-active-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4em;
+    font-size: 0.9em;
+
+    &:not(:empty) {
+        margin: 0.8em 0 1em;
+    }
+
+    .publication-filter__clear {
+        min-height: 2.5em;
+        font-size: 0.9em;
+    }
+
+    .publication-filter__tag {
+        cursor: pointer;
+        font-family: inherit;
+        min-height: 2.15em;
+
+        &::after {
+            content: "×";
+            margin-left: 0.45em;
+            font-size: 1.15em;
+            line-height: 1;
+        }
+
+        &:hover {
+            border-color: currentColor;
+        }
+    }
+}
+
+.publication-filter__year {
+    background: rgba(60, 140, 205, 0.09);
+    border-color: rgba(60, 140, 205, 0.34);
+    color: inherit;
+}
+
+.publication-bibtex {
+    white-space: nowrap;
+
+    button {
+        padding: 0;
+        border: 0;
+        background: transparent;
+        font: inherit;
+        text-decoration: underline;
+        color: $link-color;
+        cursor: pointer;
+
+        &:hover { text-decoration: none; }
+        html[data-theme="dark"] & { color: #79b8ff; }
+    }
+}
+
+.publication-citation {
+    width: 92vw;
+    max-width: 42rem;
+    color: inherit;
+    background: #fff;
+    html[data-theme="dark"] & {
+        background: #202328;
+        color: #e4e9ee;
+    }
+    border: 1px solid #8996a3;
+    border-radius: 0.6rem;
+
+    &::backdrop { background: rgba(0, 0, 0, 0.45); }
+    label { color: inherit; }
+    textarea[readonly] {
+        opacity: 1;
+        cursor: text;
+        display: block;
+        width: 100%;
+        color: inherit;
+        background: transparent;
+        margin: 0.7em 0;
+        padding: 0.65rem;
+        font: 0.86rem/1.5 monospace;
+
+        &::selection {
+            background: #22598c;
+            color: #fff;
+        }
+    }
+
+    form { text-align: right; }
+    button {
+        border: 0;
+        border-radius: 0.35em;
+        padding: 0.55em 1.15em;
+        background: #22699e;
+        color: #fff;
+        font: inherit;
+        cursor: pointer;
+    }
 }
 
 .publication-item {
@@ -798,7 +1034,8 @@ $publication-tag-colors: (
 }
 
 // Keep section targets clear of the fixed masthead on hash navigation.
-.page__content h1[id] {
+.page__content h1[id],
+#student-collaborators {
     scroll-margin-top: 4rem;
 }
 

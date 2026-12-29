@@ -3,6 +3,31 @@
 
   var image = document.querySelector('.visitor-map__image');
   if (!image) return;
+
+  // Match the theme's $large breakpoint. Move the same map so resizing
+  // preserves its statistics request and keeps the tab order in sync.
+  var map = image.closest('.visitor-map');
+  var profile = document.querySelector('.sidebar .profile_box');
+  var news = document.getElementById('-news');
+  var desktop = window.matchMedia('(min-width: 57.8125em)');
+
+  function positionMap() {
+    if (desktop.matches) {
+      profile.after(map);
+    } else {
+      news.before(map);
+    }
+  }
+
+  if (profile && news) {
+    if (!desktop.matches) positionMap();
+    if (desktop.addEventListener) {
+      desktop.addEventListener('change', positionMap);
+    } else {
+      desktop.addListener(positionMap);
+    }
+  }
+
   var root = document.documentElement;
   var requested = false;
   var loading = false;

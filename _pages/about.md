@@ -302,11 +302,11 @@ Sicong Li, Qianqian Xu, Zhiyong Yang, **Zitai Wang**, Longtao Huang, Xiaochun Ca
 
 [Mind the Way You Select Negative Texts: Pursuing the Distance Consistency in OOD Detection with VLMs](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Mind_the_Way_You_Select_Negative_Texts_Pursuing_the_Distance_CVPR_2026_paper.html)
 
-Zhikang Xu, Qianqian Xu, **Zitai Wang**, Cong Hua, Sicong Li, Zhiyong Yang, and Qingming Huang<br />*IEEE/CVF Conference on Computer Vision and Pattern Recognition* (**CVPR**), 34650-34661, 2026. \| [\[PDF\]](https://arxiv.org/pdf/2603.02618) \| [\[Code\]](https://github.com/ZhikangXu0112/InterNeg) \| [\[Poster\]](https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39066.png?t=1778511290.1313171)
+Zhikang Xu, Qianqian Xu, **Zitai Wang**, Cong Hua, Sicong Li, Zhiyong Yang, and Qingming Huang<br />*IEEE/CVF Conference on Computer Vision and Pattern Recognition* (**CVPR**), 34411-34422, 2026. \| [\[PDF\]](https://arxiv.org/pdf/2603.02618) \| [\[Code\]](https://github.com/ZhikangXu0112/InterNeg) \| [\[Poster\]](https://cvpr.thecvf.com/media/PosterPDFs/CVPR%202026/39066.png?t=1778511290.1313171)
 
 [Making Training-Free Diffusion Segmentors Scale with the Generative Power](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_Making_Training-Free_Diffusion_Segmentors_Scale_with_the_Generative_Power_CVPR_2026_paper.html)
 
-Benyuan Meng, Qianqian Xu, **Zitai Wang**, Xiaochun Cao, Longtao Huang, and Qingming Huang<br />*IEEE/CVF Conference on Computer Vision and Pattern Recognition* (**CVPR**), 35861-35871, 2026. \| [\[PDF\]](https://arxiv.org/pdf/2603.06178) \| [\[Code\]](https://github.com/Darkbblue/goca)
+Benyuan Meng, Qianqian Xu, **Zitai Wang**, Xiaochun Cao, Longtao Huang, and Qingming Huang<br />*IEEE/CVF Conference on Computer Vision and Pattern Recognition* (**CVPR**), 35612-35622, 2026. \| [\[PDF\]](https://arxiv.org/pdf/2603.06178) \| [\[Code\]](https://github.com/Darkbblue/goca)
 
 [Quantifying the Potential to Escape Filter Bubbles: A Behavior-Aware Measure via Contrastive Simulation](https://ojs.aaai.org/index.php/AAAI/article/view/38492)
 

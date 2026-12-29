@@ -6,7 +6,7 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Zitai Wang's HomePage"
+title                    : "Zitai Wang (王子泰) | ICT, CAS"
 description              : "Zitai Wang, Postdoctoral Fellow at ICT CAS. Machine learning, complex metric optimization, long-tailed learning, open-set learning."
 repository               : "wang22ti/wang22ti.github.io"
 google_scholar_stats_use_cdn : true

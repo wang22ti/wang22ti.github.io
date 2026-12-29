@@ -29,6 +29,52 @@
     return yearMatches ? parseInt(yearMatches[yearMatches.length - 1], 10) : 0;
   }
 
+  function showCitation(citation) {
+    var dialog = document.createElement("dialog");
+    dialog.className = "publication-citation";
+    dialog.setAttribute("aria-label", "Copy BibTeX manually");
+    dialog.innerHTML = '<label>Copy BibTeX manually<textarea readonly rows="11"></textarea></label>' +
+      '<form method="dialog"><button type="submit">Close</button></form>';
+    var field = dialog.querySelector("textarea");
+    field.value = citation;
+    dialog.addEventListener("close", function () { dialog.remove(); });
+    document.body.appendChild(dialog);
+    dialog.showModal();
+    field.select();
+    field.scrollTop = 0;
+  }
+
+  function addBibTeX(details, citation, title) {
+    var resource = document.createElement("span");
+    resource.className = "publication-bibtex";
+    resource.appendChild(document.createTextNode("| "));
+    var button = document.createElement("button");
+    button.type = "button";
+    button.textContent = "[BibTeX]";
+    button.title = "Copy BibTeX";
+    button.setAttribute("aria-live", "polite");
+    button.setAttribute("aria-label", "Copy BibTeX for " + title);
+    var timer;
+    button.addEventListener("click", async function () {
+      try {
+        await navigator.clipboard.writeText(citation);
+      } catch (error) {
+        showCitation(citation);
+        return;
+      }
+      window.clearTimeout(timer);
+      button.textContent = "[Copied]";
+      button.setAttribute("aria-label", "BibTeX copied");
+      timer = window.setTimeout(function () {
+        button.textContent = "[BibTeX]";
+        button.setAttribute("aria-label", "Copy BibTeX for " + title);
+      }, 1800);
+    });
+    resource.appendChild(button);
+    details.appendChild(document.createTextNode(" "));
+    details.appendChild(resource);
+  }
+
   function initializePublicationSort() {
     var anchor = document.getElementById("-publications");
     var dataElement = document.getElementById("publication-topic-data");
@@ -44,6 +90,8 @@
       return;
     }
 
+    var citationData = document.getElementById("publication-bibtex");
+    var citations = citationData ? JSON.parse(citationData.textContent) || {} : {};
     var metadataById = {};
     topicEntries.forEach(function (entry) {
       metadataById[normalizePublicationId(entry.id)] = entry;
@@ -85,6 +133,7 @@
       var article = document.createElement("article");
       article.className = "publication-item";
       article.setAttribute("data-area", area);
+      article.dataset.publicationId = publicationId;
       article.appendChild(element);
 
       var tagList = null;
@@ -103,6 +152,9 @@
         });
       }
 
+      if (citations[publicationId]) {
+        addBibTeX(details, citations[publicationId], publicationId);
+      }
       article.appendChild(details);
 
       publications.push({
@@ -139,7 +191,7 @@
     filter.innerHTML =
       '<span class="publication-filter__label">Filter:</span>' +
       '<button type="button" class="publication-filter__button" aria-haspopup="true" aria-expanded="false">' +
-      '<span class="publication-filter__value">All</span>' +
+      '<span class="publication-filter__value" aria-live="polite">All</span>' +
       '<span class="publication-filter__chevron" aria-hidden="true">&#9662;</span>' +
       "</button>" +
       '<div class="publication-filter__menu" hidden>' +
@@ -165,6 +217,11 @@
     header.appendChild(headerControls);
     header.parentNode.insertBefore(list, header.nextSibling);
 
+    var activeFilters = document.createElement("div");
+    activeFilters.className = "publication-active-filters";
+    header.parentNode.insertBefore(activeFilters, list);
+
+    var exportList = window.createPublicationExport(citations);
     var activeMode = "year";
     var selectedFilters = {
       year: [],
@@ -194,20 +251,83 @@
       })
     };
 
+    function publicationUrl(mode, choices) {
+      var url = new URL(window.location.href);
+      url.searchParams.delete("year");
+      url.searchParams.delete("topic");
+      choices.forEach(function (choice) {
+        url.searchParams.append(mode, tagClassName(choice));
+      });
+      if (mode === "topic" && !choices.length) url.searchParams.set("topic", "all");
+      url.hash = anchor.id;
+      return url.href;
+    }
+
+    function restorePublicationView() {
+      var params = new URLSearchParams(window.location.search);
+      var mode = params.has("topic") ? "topic" : "year";
+      var choices = [];
+      params.getAll(mode).forEach(function (value) {
+        var choice = filterChoices[mode].find(function (item) {
+          return tagClassName(item) === value;
+        });
+        if (choice && choices.indexOf(choice) === -1) choices.push(choice);
+      });
+      selectedFilters[mode] = choices;
+      setSortMode(mode, false);
+    }
+
     function closeFilterMenu() {
       filterMenu.hidden = true;
       filterButton.setAttribute("aria-expanded", "false");
     }
 
     function updateFilterSummary() {
-      var count = selectedFilters[activeMode].length;
-      filterValue.textContent = count ? count + " selected" : "All";
+      var selected = selectedFilters[activeMode];
+      var results = Array.from(list.querySelectorAll(".publication-item"));
+      var count = results.length;
+      var result = count + (count === 1 ? " paper" : " papers");
+      filterValue.textContent = selected.length ? result : "All (" + count + ")";
       filterButton.setAttribute(
         "aria-label",
         "Filter publications by " + (activeMode === "year" ? "year" : "tag") +
-          (count ? ". " + count + " selected." : ". All publications shown.")
+          ". " + (selected.length ? selected.join(", ") : "All") + ". " + result
       );
-      filterClear.disabled = count === 0;
+      filterClear.disabled = !selected.length;
+      activeFilters.textContent = "";
+      selected.forEach(function (choice, index) {
+        var remove = document.createElement("button");
+        remove.type = "button";
+        remove.className = "publication-filter__tag " + (activeMode === "topic"
+          ? "publication-tag--" + tagClassName(choice) : "publication-filter__year");
+        remove.textContent = choice;
+        remove.setAttribute("aria-label", "Remove " + choice + " filter");
+        remove.addEventListener("click", function () {
+          selected.splice(index, 1);
+          updateFilterOptions();
+          renderPublications();
+          var buttons = activeFilters.querySelectorAll(".publication-filter__tag");
+          (buttons[index] || buttons[index - 1] || filterButton).focus();
+        });
+        activeFilters.appendChild(remove);
+      });
+
+      if (selected.length > 1) {
+        var clear = document.createElement("button");
+        clear.type = "button";
+        clear.className = "publication-filter__clear";
+        clear.textContent = "Clear all";
+        clear.addEventListener("click", function () {
+          clearFilters();
+          filterButton.focus();
+        });
+        activeFilters.appendChild(clear);
+      }
+
+      exportList.setResults(results.map(function (article) {
+        return article.dataset.publicationId;
+      }));
+      activeFilters.appendChild(exportList.toolbar);
     }
 
     function updateFilterOptions() {
@@ -239,8 +359,6 @@
         label.appendChild(text);
         filterOptions.appendChild(label);
       });
-
-      updateFilterSummary();
     }
 
     function publicationMatchesFilter(publication) {
@@ -321,17 +439,24 @@
       });
     }
 
-    function setSortMode(mode) {
-      activeMode = mode;
-      while (list.firstChild) {
-        list.removeChild(list.firstChild);
-      }
-
-      if (mode === "topic") {
+    function renderPublications(syncUrl) {
+      list.textContent = "";
+      if (activeMode === "topic") {
         renderByTopic();
       } else {
         renderByYear();
       }
+      updateFilterSummary();
+      if (syncUrl !== false) {
+        // One history entry for the current view, even after multiple checkbox clicks.
+        var url = publicationUrl(activeMode, selectedFilters[activeMode]);
+        window.history.replaceState(window.history.state, "", url);
+      }
+    }
+
+    function setSortMode(mode, syncUrl) {
+      activeMode = mode;
+      renderPublications(syncUrl);
 
       controls.querySelectorAll("[data-sort]").forEach(function (button) {
         var isActive = button.getAttribute("data-sort") === mode;
@@ -369,50 +494,31 @@
         selected.splice(selectedIndex, 1);
       }
 
-      updateFilterSummary();
-      while (list.firstChild) {
-        list.removeChild(list.firstChild);
-      }
-      if (activeMode === "topic") {
-        renderByTopic();
-      } else {
-        renderByYear();
-      }
+      renderPublications();
     });
 
-    filterClear.addEventListener("click", function () {
+    function clearFilters() {
       selectedFilters[activeMode] = [];
       updateFilterOptions();
-      while (list.firstChild) {
-        list.removeChild(list.firstChild);
-      }
-      if (activeMode === "topic") {
-        renderByTopic();
-      } else {
-        renderByYear();
-      }
-    });
+      renderPublications();
+    }
+
+    filterClear.addEventListener("click", clearFilters);
 
     document.querySelectorAll("[data-publication-tags]").forEach(function (link) {
+      var tags = link.getAttribute("data-publication-tags").split(",").map(function (tag) {
+        return tag.trim();
+      }).filter(function (tag) {
+        return filterChoices.topic.indexOf(tag) !== -1;
+      });
+      link.href = publicationUrl("topic", tags);
       link.addEventListener("click", function (event) {
-        event.preventDefault();
-        // Prevent the theme's smooth-scroll handler from overriding the header offset.
+        // Keep the real link available for copying and opening in a new tab.
         event.stopImmediatePropagation();
-
-        selectedFilters.topic = link
-          .getAttribute("data-publication-tags")
-          .split(",")
-          .map(function (tag) {
-            return tag.trim();
-          })
-          .filter(function (tag) {
-            return filterChoices.topic.indexOf(tag) !== -1;
-          });
-
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        selectedFilters.topic = tags.slice();
         setSortMode("topic");
-        if (window.history && window.history.replaceState) {
-          window.history.replaceState(null, "", "#-publications");
-        }
         header.scrollIntoView({ behavior: "smooth", block: "start" });
       }, true);
     });
@@ -430,7 +536,7 @@
       }
     });
 
-    setSortMode("year");
+    restorePublicationView();
   }
 
   if (document.readyState === "loading") {

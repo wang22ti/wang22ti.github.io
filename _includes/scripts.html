@@ -1,7 +1,11 @@
 <script src="assets/js/main.min.js"></script>
+<script src="{{ '/assets/js/navigation.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/theme-toggle.js' | relative_url }}"></script>
 
 <script id="publication-topic-data" type="application/json">{{ site.data.publication_topics | jsonify }}</script>
+<script id="publication-bibtex" type="application/json">{{ site.data.publication_bibtex | jsonify }}</script>
+{% include publication-export.html %}
+<script src="{{ '/assets/js/publication-export.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/publication-sort.js' | relative_url }}"></script>
 
 {% include analytics.html %}

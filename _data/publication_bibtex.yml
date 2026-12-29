@@ -1,0 +1,293 @@
+# Exact title keys match publication_topics.yml. Copy only verified records.
+
+"Semantic Mismapping in Generalized Category Discovery: Evaluation and Mitigation": |-
+  @article{wang2026semantic,
+    author    = {Wang, Zitai and Xu, Qianqian and Hua, Cong and Chen, Xi and Yang, Zhiyong and Cao, Xiaochun and Huang, Qingming},
+    title     = {{Semantic Mismapping in Generalized Category Discovery: Evaluation and Mitigation}},
+    journal   = {CoRR},
+    volume    = {abs/2610.39356},
+    year      = {2026}
+  }
+
+"Dressed in Authority: Practical Black-Box Jailbreaking of MLLMs via Visual Trust Bias": |-
+  @article{liu2026authority,
+    author    = {Liu, Weihang and Xu, Qianqian and Jiang, Yangbangyan and Wang, Zitai and Yu, Zhipeng and Huang, Qingming},
+    title     = {{Dressed in Authority: Practical Black-Box Jailbreaking of MLLMs via Visual Trust Bias}},
+    journal   = {CoRR},
+    volume    = {abs/2611.22292},
+    year      = {2026}
+  }
+
+"What Remains OOD? OODConceptBench for Open-World Concept Recognition in Vision-Language Models": |-
+  @article{luo2026remains,
+    author    = {Luo, Zhiran and Yang, Zhiyong and Wang, Zitai and Li, Sicong and Xu, Qianqian and Huang, Qingming},
+    title     = {{What Remains OOD? OODConceptBench for Open-World Concept Recognition in Vision-Language Models}},
+    journal   = {CoRR},
+    volume    = {abs/2610.33564},
+    year      = {2026}
+  }
+
+"UtilityBench: Measuring Language Model Utility When Errors Have Different Costs": |-
+  @article{lei2026utilitybench,
+    author    = {Lei, Qifeng and Yang, Zhiyong and Wang, Zitai and Bao, Shilong and Zhang, Linchao and Xu, Qianqian and Huang, Qingming},
+    title     = {{UtilityBench: Measuring Language Model Utility When Errors Have Different Costs}},
+    journal   = {CoRR},
+    volume    = {abs/2610.25924},
+    year      = {2026}
+  }
+
+"Compare to Correct: Pairwise-Guided Logit Adjustment for LLM Test-Time Scaling": |-
+  @inproceedings{hua2027compare,
+    author    = {Hua, Cong and Xu, Qianqian and Wang, Zitai and Yang, Zhiyong and Bao, Shilong and Zhang, Linchao and Huang, Qingming},
+    title     = {{Compare to Correct: Pairwise-Guided Logit Adjustment for LLM Test-Time Scaling}},
+    booktitle = {International Conference on Learning Representations},
+    year      = {2027}
+  }
+
+"CurveK: Throughput-Curve Estimation for Batched Speculative Decoding": |-
+  @inproceedings{wang2027curvek,
+    author    = {Wang, Guanghui and Ma, Ting and Yang, Zhiyong and Wang, Zitai and Liu, Meizhen and Li, Jinfeng and Huang, Longtao and Xue, Hui and Hong, Haiwen and Xu, Qianqian and Huang, Qingming},
+    title     = {{CurveK: Throughput-Curve Estimation for Batched Speculative Decoding}},
+    booktitle = {International Conference on Learning Representations},
+    year      = {2027}
+  }
+
+"Learn Only What Helps: Task-Prioritized Distillation from Heterogeneous Teachers for 2D Molecular Property Prediction": |-
+  @inproceedings{zhong2027learn,
+    author    = {Zhong, Yujie and Yang, Zhiyong and Bao, Shilong and Wang, Zitai and Xu, Qianqian and Huang, Qingming},
+    title     = {{Learn Only What Helps: Task-Prioritized Distillation from Heterogeneous Teachers for 2D Molecular Property Prediction}},
+    booktitle = {International Conference on Learning Representations},
+    year      = {2027}
+  }
+
+"GoodDiffusion: Proactive Copyright Protection for Diffusion Bridge Models via Learnable Sample-specific Signatures": |-
+  @inproceedings{qin2026gooddiffusion,
+    author    = {Qin, Shixi and Yang, Zhiyong and Bao, Shilong and Wang, Zitai and Xu, Qianqian and Huang, Qingming},
+    title     = {{GoodDiffusion: Proactive Copyright Protection for Diffusion Bridge Models via Learnable Sample-specific Signatures}},
+    booktitle = {International Conference on Machine Learning},
+    pages     = {101756--101784},
+    year      = {2026}
+  }
+
+"The Bridge-Garden Dilemma in LLM Distillation: Why Mixing Hard and Soft Labels Works": |-
+  @inproceedings{wang2026bridge,
+    author    = {Wang, Guanghui and Kacuila, Kaiwen Lv and Yang, Zhiyong and Wang, Zitai and Wu, Jin-Wen and Huang, Longtao and Xu, Qianqian and Huang, Qingming},
+    title     = {{The Bridge-Garden Dilemma in LLM Distillation: Why Mixing Hard and Soft Labels Works}},
+    booktitle = {International Conference on Machine Learning},
+    pages     = {127315--127354},
+    year      = {2026}
+  }
+
+"ToPA: Block-wise Toeplitz Adaptation for Expressive and Efficient Fine-Tuning": |-
+  @inproceedings{li2026topa,
+    author    = {Li, Sicong and Xu, Qianqian and Yang, Zhiyong and Wang, Zitai and Huang, Longtao and Cao, Xiaochun and Huang, Qingming},
+    title     = {{ToPA: Block-wise Toeplitz Adaptation for Expressive and Efficient Fine-Tuning}},
+    booktitle = {Advances in Neural Information Processing Systems},
+    year      = {2026}
+  }
+
+"Mind the Way You Select Negative Texts: Pursuing the Distance Consistency in OOD Detection with VLMs": |-
+  @inproceedings{xu2026mind,
+    author    = {Xu, Zhikang and Xu, Qianqian and Wang, Zitai and Hua, Cong and Li, Sicong and Yang, Zhiyong and Huang, Qingming},
+    title     = {{Mind the Way You Select Negative Texts: Pursuing the Distance Consistency in OOD Detection with VLMs}},
+    booktitle = {IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+    pages     = {34411--34422},
+    year      = {2026}
+  }
+
+"Making Training-Free Diffusion Segmentors Scale with the Generative Power": |-
+  @inproceedings{meng2026making,
+    author    = {Meng, Benyuan and Xu, Qianqian and Wang, Zitai and Cao, Xiaochun and Huang, Longtao and Huang, Qingming},
+    title     = {{Making Training-Free Diffusion Segmentors Scale with the Generative Power}},
+    booktitle = {IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+    pages     = {35612--35622},
+    year      = {2026}
+  }
+
+"Quantifying the Potential to Escape Filter Bubbles: A Behavior-Aware Measure via Contrastive Simulation": |-
+  @inproceedings{feng2026quantifying,
+    author    = {Feng, Difu and Xu, Qianqian and Wang, Zitai and Hua, Cong and Yang, Zhiyong and Huang, Qingming},
+    title     = {{Quantifying the Potential to Escape Filter Bubbles: A Behavior-Aware Measure via Contrastive Simulation}},
+    booktitle = {AAAI Conference on Artificial Intelligence},
+    pages     = {14729--14737},
+    year      = {2026}
+  }
+
+"A Unified Perspective for Loss-Oriented Imbalanced Learning via Localization": |-
+  @article{wang2026unified,
+    author    = {Wang, Zitai and Xu, Qianqian and Yang, Zhiyong and Xu, Zhikang and Zhang, Linchao and Cao, Xiaochun and Huang, Qingming},
+    title     = {{A Unified Perspective for Loss-Oriented Imbalanced Learning via Localization}},
+    journal   = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+    volume    = {48},
+    number    = {1},
+    pages     = {639--656},
+    year      = {2026}
+  }
+
+"DirMixE: Harnessing Test Agnostic Long-tail Recognition with Hierarchical Label Variations": |-
+  @article{yang2026dirmixe,
+    author    = {Yang, Zhiyong and Xu, Qianqian and Li, Sicong and Wang, Zitai and Cao, Xiaochun and Huang, Qingming},
+    title     = {{DirMixE: Harnessing Test Agnostic Long-Tail Recognition With Hierarchical Label Vartiations}},
+    journal   = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+    volume    = {48},
+    number    = {4},
+    pages     = {4605--4622},
+    year      = {2026}
+  }
+
+"ABKD: Pursuing a Proper Allocation of the Probability Mass in Knowledge Distillation via $\\alpha$-$\\beta$-Divergence": |-
+  @inproceedings{wang2025abkd,
+    author    = {Wang, Guanghui and Yang, Zhiyong and Wang, Zitai and Wang, Shi and Xu, Qianqian and Huang, Qingming},
+    title     = {{ABKD: Pursuing a Proper Allocation of the Probability Mass in Knowledge Distillation via $\alpha$-$\beta$-Divergence}},
+    booktitle = {International Conference on Machine Learning},
+    pages     = {65167--65212},
+    year      = {2025}
+  }
+
+"OpenworldAUC: Towards Unified Evaluation and Optimization for Open-world Prompt Tuning": |-
+  @inproceedings{hua2025openworldauc,
+    author    = {Hua, Cong and Xu, Qianqian and Yang, Zhiyong and Wang, Zitai and Bao, Shilong and Huang, Qingming},
+    title     = {{OpenworldAUC: Towards Unified Evaluation and Optimization for Open-world Prompt Tuning}},
+    booktitle = {International Conference on Machine Learning},
+    pages     = {24975--25020},
+    year      = {2025}
+  }
+
+"Focal-SAM: Focal Sharpness-Aware Minimization for Long-Tailed Classification": |-
+  @inproceedings{li2025focal,
+    author    = {Li, Sicong and Xu, Qianqian and Yang, Zhiyong and Wang, Zitai and Zhang, Linchao and Cao, Xiaochun and Huang, Qingming},
+    title     = {{Focal-SAM: Focal Sharpness-Aware Minimization for Long-Tailed Classification}},
+    booktitle = {International Conference on Machine Learning},
+    pages     = {36624--36651},
+    year      = {2025}
+  }
+
+"EDGE: Unknown-aware Multi-label Learning by Energy Distribution Gap Expansion": |-
+  @inproceedings{sun2025edge,
+    author    = {Sun, Yuchen and Xu, Qianqian and Wang, Zitai and Yang, Zhiyong and He, Junwei},
+    title     = {{EDGE: Unknown-aware Multi-label Learning by Energy Distribution Gap Expansion}},
+    booktitle = {AAAI Conference on Artificial Intelligence},
+    pages     = {12613--12621},
+    year      = {2025}
+  }
+
+"Top-K Pairwise Ranking: Bridging the Gap Among Ranking-Based Measures for Multi-Label Classification": |-
+  @article{wang2025topk,
+    author    = {Wang, Zitai and Xu, Qianqian and Yang, Zhiyong and Wen, Peisong and He, Yuan and Cao, Xiaochun and Huang, Qingming},
+    title     = {{Top-K Pairwise Ranking: Bridging the Gap Among Ranking-Based Measures for Multi-label Classification}},
+    journal   = {International Journal of Computer Vision},
+    volume    = {133},
+    number    = {1},
+    pages     = {211--253},
+    year      = {2025}
+  }
+
+"Harnessing Hierarchical Label Distribution Variations in Test Agnostic Long-tail Recognition": |-
+  @inproceedings{yang2024harnessing,
+    author    = {Yang, Zhiyong and Xu, Qianqian and Wang, Zitai and Li, Sicong and Han, Boyu and Bao, Shilong and Cao, Xiaochun and Huang, Qingming},
+    title     = {{Harnessing Hierarchical Label Distribution Variations in Test Agnostic Long-tail Recognition}},
+    booktitle = {International Conference on Machine Learning},
+    pages     = {56624--56664},
+    year      = {2024}
+  }
+
+"Not All Diffusion Model Activations Have Been Evaluated as Discriminative Features": |-
+  @inproceedings{meng2024activations,
+    author    = {Meng, Benyuan and Xu, Qianqian and Wang, Zitai and Cao, Xiaochun and Huang, Qingming},
+    title     = {{Not All Diffusion Model Activations Have Been Evaluated as Discriminative Features}},
+    booktitle = {Advances in Neural Information Processing Systems},
+    pages     = {55141--55177},
+    year      = {2024}
+  }
+
+"Suppress Content Shift: Better Diffusion Features via Off-the-Shelf Generation Techniques": |-
+  @inproceedings{meng2024suppress,
+    author    = {Meng, Benyuan and Xu, Qianqian and Wang, Zitai and Yang, Zhiyong and Cao, Xiaochun and Huang, Qingming},
+    title     = {{Suppress Content Shift: Better Diffusion Features via Off-the-Shelf Generation Techniques}},
+    booktitle = {Advances in Neural Information Processing Systems},
+    pages     = {18910--18939},
+    year      = {2024}
+  }
+
+"ADA-GAD: Anomaly-Denoised Autoencoders for Graph Anomaly Detection": |-
+  @inproceedings{he2024adagad,
+    author    = {He, Junwei and Xu, Qianqian and Jiang, Yangbangyan and Wang, Zitai and Huang, Qingming},
+    title     = {{ADA-GAD: Anomaly-Denoised Autoencoders for Graph Anomaly Detection}},
+    booktitle = {AAAI Conference on Artificial Intelligence},
+    pages     = {8481--8489},
+    year      = {2024}
+  }
+
+"HGOE: Hybrid External and Internal Graph Outlier Exposure for Graph Out-of-Distribution Detection": |-
+  @inproceedings{he2024hgoe,
+    author    = {He, Junwei and Xu, Qianqian and Jiang, Yangbangyan and Wang, Zitai and Sun, Yuchen and Huang, Qingming},
+    title     = {{HGOE: Hybrid External and Internal Graph Outlier Exposure for Graph Out-of-Distribution Detection}},
+    booktitle = {ACM International Conference on Multimedia},
+    pages     = {1544--1553},
+    year      = {2024}
+  }
+
+"Optimizing Partial Area Under the Top-k Curve: Theory and Practice": |-
+  @article{wang2023optimizing,
+    author    = {Wang, Zitai and Xu, Qianqian and Yang, Zhiyong and He, Yuan and Cao, Xiaochun and Huang, Qingming},
+    title     = {{Optimizing Partial Area Under the Top-k Curve: Theory and Practice}},
+    journal   = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+    volume    = {45},
+    number    = {4},
+    pages     = {5053--5069},
+    year      = {2023}
+  }
+
+"A Unified Generalization Analysis of Re-Weighting and Logit-Adjustment for Imbalanced Learning": |-
+  @inproceedings{wang2023generalization,
+    author    = {Wang, Zitai and Xu, Qianqian and Yang, Zhiyong and He, Yuan and Cao, Xiaochun and Huang, Qingming},
+    title     = {{A Unified Generalization Analysis of Re-Weighting and Logit-Adjustment for Imbalanced Learning}},
+    booktitle = {Advances in Neural Information Processing Systems},
+    pages     = {48417--48430},
+    year      = {2023}
+  }
+
+"OpenAUC: Towards AUC-Oriented Open-Set Recognition": |-
+  @inproceedings{wang2022openauc,
+    author    = {Wang, Zitai and Xu, Qianqian and Yang, Zhiyong and He, Yuan and Cao, Xiaochun and Huang, Qingming},
+    title     = {{OpenAUC: Towards AUC-Oriented Open-Set Recognition}},
+    booktitle = {Advances in Neural Information Processing Systems},
+    pages     = {25033--25045},
+    year      = {2022}
+  }
+
+"Confederated Learning: Going Beyond Centralization": |-
+  @inproceedings{wang2022confederated,
+    author    = {Wang, Zitai and Xu, Qianqian and Ma, Ke and Cao, Xiaochun and Huang, Qingming},
+    title     = {{Confederated Learning: Going Beyond Centralization}},
+    booktitle = {ACM International Conference on Multimedia},
+    pages     = {2939--2947},
+    year      = {2022}
+  }
+
+"Implicit feedbacks are not always favorable: Iterative Relabeled One-Class Collaborative Filtering against Noisy Interactions": |-
+  @inproceedings{wang2021implicit,
+    author    = {Wang, Zitai and Xu, Qianqian and Yang, Zhiyong and Cao, Xiaochun and Huang, Qingming},
+    title     = {{Implicit Feedbacks are Not Always Favorable: Iterative Relabeled One-Class Collaborative Filtering against Noisy Interactions}},
+    booktitle = {ACM International Conference on Multimedia},
+    pages     = {3070--3078},
+    year      = {2021}
+  }
+
+"Adversarial Preference Learning with Pairwise Comparisons": |-
+  @inproceedings{wang2019adversarial,
+    author    = {Wang, Zitai and Xu, Qianqian and Ma, Ke and Jiang, Yangbangyan and Cao, Xiaochun and Huang, Qingming},
+    title     = {{Adversarial Preference Learning with Pairwise Comparisons}},
+    booktitle = {ACM International Conference on Multimedia},
+    pages     = {656--664},
+    year      = {2019}
+  }
+
+"When Measures are Unreliable: Imperceptible Adversarial Perturbations toward Top-k Multi-Label Learning": |-
+  @inproceedings{sun2023measures,
+    author    = {Sun, Yuchen and Xu, Qianqian and Wang, Zitai and Huang, Qingming},
+    title     = {{When Measures are Unreliable: Imperceptible Adversarial Perturbations toward Top-k Multi-Label Learning}},
+    booktitle = {ACM International Conference on Multimedia},
+    pages     = {1515--1526},
+    year      = {2023}
+  }

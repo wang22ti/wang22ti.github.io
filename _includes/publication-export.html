@@ -1,0 +1,20 @@
+<dialog class="bib-picker" aria-labelledby="bib-heading">
+  <div class="bib-panel">
+    <div class="bib-heading">
+      <h2 id="bib-heading">Select papers</h2>
+      <button type="button" data-action="close" aria-label="Close">×</button>
+    </div>
+    <input type="search" placeholder="Search by title, author or year" aria-label="Search papers">
+    <div class="bib-tools">
+      <button type="button" data-action="all">Select all</button>
+      <button type="button" data-action="clear">Clear</button>
+      <button type="button" data-action="results">Use results</button>
+    </div>
+    <div class="bib-rows" role="group" aria-label="Papers to export"></div>
+    <div class="bib-footer">
+      <strong aria-live="polite"></strong>
+      <button type="button" data-action="done">Done</button>
+      <button type="button" data-action="download">Download .bib</button>
+    </div>
+  </div>
+</dialog>
