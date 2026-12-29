@@ -8,13 +8,6 @@ redirect_from:
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 # About Me
 
 Hi! I'm Zitai Wang (email: wangzitai@ict.ac.cn). I am currently a Postdoctoral Fellow at the Institute of Computing Technology, Chinese Academy of Sciences (ICT, CAS), advised by Prof. **[Qianqian Xu](https://qianqianxu010.github.io/)**. I received my Ph.D. from the Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS), under the supervision of Prof. **[Qingming Huang](https://qmhuang-ucas.github.io/)** (IEEE Fellow).

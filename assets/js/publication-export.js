@@ -1,4 +1,4 @@
-function createPublicationExport(citations) {
+function createPublicationExport(citations, venues) {
   "use strict";
 
   var dialog = document.querySelector(".bib-picker");
@@ -16,6 +16,10 @@ function createPublicationExport(citations) {
     return dialog.querySelector('[data-action="' + name + '"]');
   }
   var catalog = Object.keys(citations);
+  var searchText = new Map(catalog.map(function (id) {
+    var venue = venues && venues[id];
+    return [id, [id, venue, citations[id]].join(" ").toLowerCase()];
+  }));
   var results, ordered, selected;
 
   function updateCount() {
@@ -25,10 +29,15 @@ function createPublicationExport(citations) {
   }
 
   function setResults(ids) {
-    results = ids.filter(function (id) { return citations[id]; });
-    selected = new Set(results);
+    var next = ids.filter(function (id) { return citations[id]; });
+    var matches = new Set(next);
+    // A different sort order alone should not undo manual selections.
+    var sameResults = results && results.length === next.length &&
+      results.every(function (id) { return matches.has(id); });
+    if (!sameResults) selected = new Set(next);
+    results = next;
     // Preserve the displayed order, followed by any papers added from outside the filter.
-    ordered = results.concat(catalog.filter(function (id) { return !selected.has(id); }));
+    ordered = results.concat(catalog.filter(function (id) { return !matches.has(id); }));
     action("results").hidden = results.length === catalog.length;
     action("results").textContent = "Use results (" + results.length + ")";
     updateCount();
@@ -39,7 +48,7 @@ function createPublicationExport(citations) {
     var terms = query.split(/[\s,]+/);
     rows.textContent = "";
     ordered.forEach(function (id) {
-      var text = (id + " " + citations[id]).toLowerCase();
+      var text = searchText.get(id);
       if (!terms.every(function (term) { return text.includes(term); })) return;
       var label = document.createElement("label");
       var checkbox = document.createElement("input");

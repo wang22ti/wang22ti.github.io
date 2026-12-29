@@ -44,10 +44,9 @@
     field.scrollTop = 0;
   }
 
-  function addBibTeX(details, citation, title) {
+  function addBibTeX(resources, citation, title) {
     var resource = document.createElement("span");
     resource.className = "publication-bibtex";
-    resource.appendChild(document.createTextNode("| "));
     var button = document.createElement("button");
     button.type = "button";
     button.textContent = "[BibTeX]";
@@ -71,8 +70,22 @@
       }, 1800);
     });
     resource.appendChild(button);
-    details.appendChild(document.createTextNode(" "));
-    details.appendChild(resource);
+    resources.appendChild(resource);
+  }
+
+  function groupResources(details) {
+    var resources = document.createElement("span");
+    resources.className = "publication-resources";
+    // Markdown separates resource links with plain-text pipes. Let CSS lay them out.
+    details.querySelectorAll("a").forEach(function (link) {
+      var separator = link.previousSibling;
+      if (!separator || separator.nodeType !== Node.TEXT_NODE || !/\|\s*$/.test(separator.data)) return;
+      separator.data = separator.data.replace(/\s*\|\s*$/, "");
+      var resource = document.createElement("span");
+      resource.appendChild(link);
+      resources.appendChild(resource);
+    });
+    return resources;
   }
 
   function initializePublicationSort() {
@@ -106,6 +119,7 @@
 
     var yearHeadings = [];
     var publications = [];
+    var venues = {};
     var currentYear = null;
 
     publicationElements.forEach(function (element) {
@@ -125,7 +139,11 @@
       }
 
       var titleLink = element.querySelector("a[href]");
+      if (!titleLink.getAttribute("href").trim()) titleLink.removeAttribute("href");
       var publicationId = normalizePublicationId(titleLink.textContent);
+      // Venue abbreviations are shown on the page but omitted from the BibTeX.
+      var venue = details.querySelector("em ~ strong");
+      venues[publicationId] = venue ? venue.textContent : "";
       var metadata = metadataById[publicationId] || {};
       var area = metadata.area || "Other";
       var tags = Array.isArray(metadata.tags) ? metadata.tags : [];
@@ -140,21 +158,26 @@
       if (tags.length) {
         tagList = document.createElement("span");
         tagList.className = "publication-tags";
-        tagList.setAttribute("role", "list");
+        tagList.setAttribute("role", "group");
         tagList.setAttribute("aria-label", "Research tags");
 
         tags.forEach(function (tag) {
-          var tagElement = document.createElement("span");
+          var tagElement = document.createElement("button");
+          tagElement.type = "button";
           tagElement.className = "publication-tag publication-tag--" + tagClassName(tag);
-          tagElement.setAttribute("role", "listitem");
+          tagElement.setAttribute("aria-label", "Filter papers by " + tag);
           tagElement.textContent = tag;
+          tagElement.addEventListener("click", function () {
+            showTopics([tag]);
+            filterButton.focus({ preventScroll: true });
+          });
           tagList.appendChild(tagElement);
         });
       }
 
-      if (citations[publicationId]) {
-        addBibTeX(details, citations[publicationId], publicationId);
-      }
+      var resources = groupResources(details);
+      if (citations[publicationId]) addBibTeX(resources, citations[publicationId], publicationId);
+      if (resources.childElementCount) details.appendChild(resources);
       article.appendChild(details);
 
       publications.push({
@@ -221,7 +244,7 @@
     activeFilters.className = "publication-active-filters";
     header.parentNode.insertBefore(activeFilters, list);
 
-    var exportList = window.createPublicationExport(citations);
+    var exportList = window.createPublicationExport(citations, venues);
     var activeMode = "year";
     var selectedFilters = {
       year: [],
@@ -470,7 +493,7 @@
 
     controls.addEventListener("click", function (event) {
       var button = event.target.closest("[data-sort]");
-      if (button) {
+      if (button && button.dataset.sort !== activeMode) {
         setSortMode(button.getAttribute("data-sort"));
       }
     });
@@ -505,6 +528,12 @@
 
     filterClear.addEventListener("click", clearFilters);
 
+    function showTopics(tags) {
+      selectedFilters.topic = tags.slice();
+      setSortMode("topic");
+      header.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
     document.querySelectorAll("[data-publication-tags]").forEach(function (link) {
       var tags = link.getAttribute("data-publication-tags").split(",").map(function (tag) {
         return tag.trim();
@@ -517,9 +546,7 @@
         event.stopImmediatePropagation();
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
-        selectedFilters.topic = tags.slice();
-        setSortMode("topic");
-        header.scrollIntoView({ behavior: "smooth", block: "start" });
+        showTopics(tags);
       }, true);
     });
 
