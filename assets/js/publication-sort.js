@@ -265,12 +265,19 @@
         });
 
         if (yearPublications.length) {
-          list.appendChild(heading);
+          var group = document.createElement("section");
+          group.className = "publication-year";
+          group.setAttribute("aria-labelledby", heading.id);
+          group.appendChild(heading);
+
+          var papers = document.createElement("div");
+          group.appendChild(papers);
+          list.appendChild(group);
           yearPublications.forEach(function (publication) {
             if (publication.tagList && publication.tagList.parentNode) {
               publication.tagList.parentNode.removeChild(publication.tagList);
             }
-            list.appendChild(publication.article);
+            papers.appendChild(publication.article);
           });
         }
       });
