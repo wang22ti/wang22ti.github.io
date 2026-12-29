@@ -205,11 +205,98 @@ html[data-theme="dark"] .news-box li > strong:first-child font {
     color: #79b8ff;
 }
 
+.page__content {
+    .dated-list, .student-list {
+        display: grid;
+        grid-template-columns: max-content minmax(0, 1fr);
+        gap: 0.45em 1.25em;
+        line-height: 1.6;
+
+        @include breakpoint($large) {
+            font-size: 16px;
+        }
+
+        dt, dd {
+            margin: 0;
+            font: inherit;
+        }
+
+        dt {
+            grid-column: 1;
+        }
+
+        dd {
+            grid-column: 2;
+        }
+
+        span[lang="zh"] {
+            display: inline-block;
+            max-width: 100%;
+            text-wrap: balance;
+            font-size: 0.92em;
+            color: #606c78;
+
+            html[data-theme="dark"] & {
+                color: #b3bec9;
+            }
+        }
+    }
+
+    .dated-list {
+        dt {
+            color: #315675;
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+
+            html[data-theme="dark"] & {
+                color: #a2c9ef;
+            }
+        }
+
+        // Add space before the first entry of each new year or month.
+        dt:not(:first-child), dt:not(:first-child) + dd {
+            margin-top: 0.4em;
+        }
+    }
+
+    .student-list {
+        grid-template-columns: 11.75em max-content;
+        gap: 0.7em 1em;
+        font-size: 0.9375rem;
+        white-space: nowrap;
+        overflow-x: auto;
+        scrollbar-width: thin;
+
+        @include breakpoint($x-large) {
+            font-size: 1rem;
+        }
+
+        // The edge shadow disappears when the last column is fully visible.
+        --list-bg: #fff;
+        background:
+            linear-gradient(var(--list-bg), var(--list-bg)) right / 14px 100% no-repeat local,
+            linear-gradient(to left, rgba(100, 122, 148, 0.2), transparent) right / 12px 100% no-repeat scroll;
+
+        html[data-theme="dark"] & {
+            --list-bg: #17191c;
+        }
+
+        span[lang="zh"] {
+            font-size: 0.9em;
+            text-wrap: nowrap;
+        }
+    }
+}
+
 .service-grid {
     display: grid;
     grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
     gap: 1.25em;
     margin: 0.5em 0 1.5em 0;
+
+    @include breakpoint($x-large) {
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+    }
 
     .service-column h2 {
         margin-top: 0;
@@ -244,6 +331,14 @@ html[data-theme="dark"] .news-box li > strong:first-child font {
     margin: 0;
     padding-left: 0;
     list-style: none;
+}
+
+.research-grid ul {
+    grid-template-columns: repeat(auto-fit, minmax(14.5rem, 1fr));
+
+    @media (min-width: 720px) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }
 
 .people-grid li {

@@ -76,26 +76,44 @@ My research interests include machine learning and data mining, with a particula
 
 ## Honors & Awards
 
-- *2026* **CAS Outstanding Doctoral Dissertation (中国科学院优秀博士学位论文)** [\[Page\]](https://www.ucas.ac.cn/tz/cdc2f5a2675b47e6a65f5db29c19951f.htm)
-- *2026* BSIG 2026 Outstanding Doctoral Dissertation Nomination (北京图像图形学会优秀博士学位论文提名) [\[Page\]](https://mp.weixin.qq.com/s/hNYxvd32mwEY8jbTfxvZOA)
-- *2026* **1st Place Award at the CVPR 2026 VizWiz Grand Challenge Workshop (Grounding All Valid Answers Track)**
-- *2025* **CSIG Outstanding Doctoral Dissertation Award (中国图像图形学会优博)** [\[Page\]](https://www.csig.org.cn/21/202511/52973.html)
-- *2025* **ACM Beijing Doctoral Dissertation Award (ACM 北京分会优秀博士学位论文奖)** [\[Page\]](https://mp.weixin.qq.com/s/aMssSvLJLGxhW3cMKUI7bg)
-- *2025* **1st Place Award at the 3rd CVPR Workshop on Compositional 3D Vision (Coarse-Grained GCR Track)**
-- *2024* CAS President Award (Excellent Prize) (中国科学院院长优秀奖)
-- *2024* Excellent Graduate of Beijing & UCAS (北京市优秀毕业生，中国科学院大学优秀毕业生)
-- *2023* National Scholarship, Ministry of Education of the PRC. (国家奖学金)
-- *2021* Director Scholarship (Excellent Prize), IIE, CAS. (中国科学院信工所所长优秀奖)
-- *2019* Excellent Graduate of Beijing & BJTU (北京市优秀毕业生，北京交通大学优秀毕业生)
+2026
+: **CAS Outstanding Doctoral Dissertation <span lang="zh">(中国科学院优秀博士学位论文)</span>** [\[Page\]](https://www.ucas.ac.cn/tz/cdc2f5a2675b47e6a65f5db29c19951f.htm)
+: BSIG 2026 Outstanding Doctoral Dissertation Nomination <span lang="zh">(北京图像图形学会优秀博士学位论文提名)</span> [\[Page\]](https://mp.weixin.qq.com/s/hNYxvd32mwEY8jbTfxvZOA)
+: **1st Place Award at the CVPR 2026 VizWiz Grand Challenge Workshop (Grounding All Valid Answers Track)**
+
+2025
+: **CSIG Outstanding Doctoral Dissertation Award <span lang="zh">(中国图像图形学会优博)</span>** [\[Page\]](https://www.csig.org.cn/21/202511/52973.html)
+: **ACM Beijing Doctoral Dissertation Award <span lang="zh">(ACM 北京分会优秀博士学位论文奖)</span>** [\[Page\]](https://mp.weixin.qq.com/s/aMssSvLJLGxhW3cMKUI7bg)
+: **1st Place Award at the 3rd CVPR Workshop on Compositional 3D Vision (Coarse-Grained GCR Track)**
+
+2024
+: CAS President Award (Excellent Prize) <span lang="zh">(中国科学院院长优秀奖)</span>
+: Excellent Graduate of Beijing & UCAS <span lang="zh">(北京市优秀毕业生，中国科学院大学优秀毕业生)</span>
+
+2023
+: National Scholarship, Ministry of Education of the PRC. <span lang="zh">(国家奖学金)</span>
+
+2021
+: Director Scholarship (Excellent Prize), IIE, CAS. <span lang="zh">(中国科学院信工所所长优秀奖)</span>
+
+2019
+: Excellent Graduate of Beijing & BJTU <span lang="zh">(北京市优秀毕业生，北京交通大学优秀毕业生)</span>
+{: .dated-list}
 
 ## Projects & Funding
 
-- *2026* Company-Initiated Research Project (企业自主科研项目)
-- *2025* **Young Scientists Fund (C Class) of the National Natural Science Foundation of China (国家自然科学基金青年科学基金 C 类)**
-- *2025* General Program of the Chinese Postdoctoral Science Foundation (中国博士后科学基金面上项目资助) [\[Page\]](https://www.chinapostdoctor.org.cn/article?inid=05026d3c-9939-4c9c-9f7a-7216332abd26&catid=8c892b1c-4ade-4a5f-9a87-5e736cb5e9f9)
-- *2025* Incubation Project of the Beijing Natural Science Foundation – Haidian Original Innovation Joint Fund (北京市自然科学基金-海淀原始创新联合基金培育项目)
-- *2025* Special Research Assistant Funding Program of the Chinese Academy of Sciences (中国科学院特别研究助理资助项目)
-- *2024* **Postdoctoral Innovative Talents Support Program (博士后创新人才支持计划)** [\[Page\]](https://www.chinapostdoctor.org.cn/article?inid=82116029-75c1-4069-b382-7363c7cd076f&catname=%E9%80%9A%E7%9F%A5%E5%85%AC%E5%91%8A&catid=8c892b1c-4ade-4a5f-9a87-5e736cb5e9f9)
+2026
+: Company-Initiated Research Project <span lang="zh">(企业自主科研项目)</span>
+
+2025
+: **Young Scientists Fund (C Class) of the National Natural Science Foundation of China <span lang="zh">(国家自然科学基金青年科学基金 C 类)</span>**
+: General Program of the Chinese Postdoctoral Science Foundation <span lang="zh">(中国博士后科学基金面上项目资助)</span> [\[Page\]](https://www.chinapostdoctor.org.cn/article?inid=05026d3c-9939-4c9c-9f7a-7216332abd26&catid=8c892b1c-4ade-4a5f-9a87-5e736cb5e9f9)
+: Incubation Project of the Beijing Natural Science Foundation – Haidian Original Innovation Joint Fund <span lang="zh">(北京市自然科学基金-海淀原始创新联合基金培育项目)</span>
+: Special Research Assistant Funding Program of the Chinese Academy of Sciences <span lang="zh">(中国科学院特别研究助理资助项目)</span>
+
+2024
+: **Postdoctoral Innovative Talents Support Program <span lang="zh">(博士后创新人才支持计划)</span>** [\[Page\]](https://www.chinapostdoctor.org.cn/article?inid=82116029-75c1-4069-b382-7363c7cd076f&catname=%E9%80%9A%E7%9F%A5%E5%85%AC%E5%91%8A&catid=8c892b1c-4ade-4a5f-9a87-5e736cb5e9f9)
+{: .dated-list}
 
 
 # 💬 Services
@@ -150,13 +168,25 @@ My research interests include machine learning and data mining, with a particula
 
 ## Invited Talks & Presentations
 
-- *2026.05*: &nbsp; Forum for CSIG Outstanding Doctoral Dissertation Awardees, CCIG 2026 (CSIG 优博论坛，2026 中国图像图形大会). [\[Page\]](https://mp.weixin.qq.com/s?__biz=MzUxMDE4MzAzOA==&mid=2247856721&idx=4&sn=2b527a800c3f98bfcea1b295f27e59fc&chksm=f8faae048710b6f00702a80c3ffda3aee02d649b82c1796fba31df586464b6cd9a430c4bf750)
-- *2025.11*: &nbsp; Beijing Youth Science and Technology Salon (北京青年科技沙龙). [\[Page\]](https://mp.weixin.qq.com/s/pbxasNprMey2aul4Tx_TOg)
-- *2024.01*: &nbsp; TechBeat Talk of NeurIPS 2023. [\[Video\]](https://www.techbeat.net/talk-info?id=846)
-- *2023.12*: &nbsp; AI TIME Talk of NeurIPS 2023. [\[Page\]](https://mp.weixin.qq.com/s/ur6aB8ojkmlhgtW-bIxLXw)
-- *2023.12*: &nbsp; Young Scientists Conference of CSIG (CSIG 青年科学家会议). [\[Poster\]](https://raw.githubusercontent.com/wang22ti/OpenAUC/main/CSIG%20youth%20poster%20-%20OpenAUC.jpg)
-- *2023.10*: &nbsp; Ph.D. Student Forum, PRCV 2023 (博士生论坛，PRCV 2023). [\[Page\]](https://mp.weixin.qq.com/s/2mSlWBu7NYo88SjFD8Wn8Q)
-- *2023.02*: &nbsp; AI TIME Youth PhD Talk of NeurIPS 2022. [\[Video\]](https://www.bilibili.com/video/BV1624y1G7un/)
+2026.05
+: Forum for CSIG Outstanding Doctoral Dissertation Awardees, CCIG 2026 (CSIG 优博论坛，2026 中国图像图形大会). [\[Page\]](https://mp.weixin.qq.com/s?__biz=MzUxMDE4MzAzOA==&mid=2247856721&idx=4&sn=2b527a800c3f98bfcea1b295f27e59fc&chksm=f8faae048710b6f00702a80c3ffda3aee02d649b82c1796fba31df586464b6cd9a430c4bf750)
+
+2025.11
+: Beijing Youth Science and Technology Salon (北京青年科技沙龙). [\[Page\]](https://mp.weixin.qq.com/s/pbxasNprMey2aul4Tx_TOg)
+
+2024.01
+: TechBeat Talk of NeurIPS 2023. [\[Video\]](https://www.techbeat.net/talk-info?id=846)
+
+2023.12
+: AI TIME Talk of NeurIPS 2023. [\[Page\]](https://mp.weixin.qq.com/s/ur6aB8ojkmlhgtW-bIxLXw)
+: Young Scientists Conference of CSIG (CSIG 青年科学家会议). [\[Poster\]](https://raw.githubusercontent.com/wang22ti/OpenAUC/main/CSIG%20youth%20poster%20-%20OpenAUC.jpg)
+
+2023.10
+: Ph.D. Student Forum, PRCV 2023 (博士生论坛，PRCV 2023). [\[Page\]](https://mp.weixin.qq.com/s/2mSlWBu7NYo88SjFD8Wn8Q)
+
+2023.02
+: AI TIME Youth PhD Talk of NeurIPS 2022. [\[Video\]](https://www.bilibili.com/video/BV1624y1G7un/)
+{: .dated-list}
 
 # 🤝 Collaborators
 
@@ -172,7 +202,7 @@ My research interests include machine learning and data mining, with a particula
 ## Research Collaborators
 
 <div class='people-block'>
-<div class='people-grid' markdown='1'>
+<div class='people-grid research-grid' markdown='1'>
 - [**Xiaochun Cao (操晓春)**](http://people.ucas.ac.cn/~xiaochun)
 - [**Zhiyong Yang (杨智勇)**](https://joshuaas.github.io/)
 - [**Ke Ma (马坷)**](https://www.researchgate.net/profile/Ke_Ma10)
@@ -186,19 +216,39 @@ My research interests include machine learning and data mining, with a particula
 
 ### Ph.D. Students
 
-- [**Cong Hua (华聪)**](https://huacong.github.io/): ICLR 2027, ICML 2025, ICML 2024*（**中国科协青年科技人才培育工程博士生专项计划**）
-- [**Sicong Li (李斯骢)**](https://scongl.github.io/): NeurIPS 2026, ICML 2025
-- [**Shixi Qin (秦世熙)**](https://scholar.google.com/citations?user=CKEQ7ncAAAAJ): **ICML 2026 (Oral)**, ICML 2025*（国家奖学金）
+[**Cong Hua (华聪)**](https://huacong.github.io/)
+: ICLR 2027, ICML 2025, ICML 2024*<span lang="zh">（**中国科协青年科技人才培育工程博士生专项计划**）</span>
+
+[**Sicong Li (李斯骢)**](https://scongl.github.io/)
+: NeurIPS 2026, ICML 2025
+
+[**Shixi Qin (秦世熙)**](https://scholar.google.com/citations?user=CKEQ7ncAAAAJ)
+: **ICML 2026 (Oral)**, ICML 2025*<span lang="zh">（国家奖学金）</span>
+{: .student-list}
 
 ### Master's Students
 
-- [**Yuchen Sun (孙宇辰)**](https://scholar.google.com/citations?user=2qt1xn4AAAAJ): AAAI 2025, **ACM MM 2023 (Oral)**, 计算机学报（**中国图像图形学会优硕**、北京图像图形学会优硕，毕业去向：京东）
-- [**Junwei He (何俊伟)**](https://jweihe.github.io/): ACM MM 2024, AAAI 2024（国家奖学金，毕业去向：字节跳动）
-- [**Benyuan Meng (孟本源)**](https://darkbblue.github.io/): CVPR 2026, **NeurIPS 2024 (Spotlight)**, NeurIPS 2024（毕业去向：中山大学 博士）
-- [**Zhikang Xu (许志康)**](https://scholar.google.com/citations?user=wwY0uL0AAAAJ): CVPR 2026
-- [**Difu Feng (冯迪夫)**](https://scholar.google.com/citations?user=AUjc98YAAAAJ): AAAI 2026
-- [**Guanghui Wang (王广辉)**](https://ghwang-s.github.io/): ICLR 2027, ICML 2026, **ICML 2025 (Oral)**
-- **Yujie Zhong (钟玉杰)**: ICLR 2027
+[**Yuchen Sun (孙宇辰)**](https://scholar.google.com/citations?user=2qt1xn4AAAAJ)
+: AAAI 2025, **ACM MM 2023 (Oral)**, 计算机学报<span lang="zh">（**中国图像图形学会优硕**、北京图像图形学会优硕，毕业去向：京东）</span>
+
+[**Junwei He (何俊伟)**](https://jweihe.github.io/)
+: ACM MM 2024, AAAI 2024<span lang="zh">（国家奖学金，毕业去向：字节跳动）</span>
+
+[**Benyuan Meng (孟本源)**](https://darkbblue.github.io/)
+: CVPR 2026, **NeurIPS 2024 (Spotlight)**, NeurIPS 2024<span lang="zh">（毕业去向：中山大学 博士）</span>
+
+[**Zhikang Xu (许志康)**](https://scholar.google.com/citations?user=wwY0uL0AAAAJ)
+: CVPR 2026
+
+[**Difu Feng (冯迪夫)**](https://scholar.google.com/citations?user=AUjc98YAAAAJ)
+: AAAI 2026
+
+[**Guanghui Wang (王广辉)**](https://ghwang-s.github.io/)
+: ICLR 2027, ICML 2026, **ICML 2025 (Oral)**
+
+**Yujie Zhong (钟玉杰)**
+: ICLR 2027
+{: .student-list}
 
 \* Not co-authored with me.
 
