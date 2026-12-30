@@ -279,9 +279,9 @@ Cong Hua, Qianqian Xu, **Zitai Wang**, Zhiyong Yang, Shilong Bao, Linchao Zhang,
 
 Guanghui Wang, Ting Ma, Zhiyong Yang, **Zitai Wang**, Meizhen Liu, Jinfeng Li, Longtao Huang, Hui Xue, Haiwen Hong, Qianqian Xu, and Qingming Huang<br />*International Conference on Learning Representations* (**ICLR**), 2027. (Accepted) \| [\[PDF\]](https://arxiv.org/pdf/2612.05252) \| [\[Code\]](https://github.com/Alibaba-VELLDEPTH/CurveK)
 
-[Learn Only What Helps: Task-Prioritized Distillation from Heterogeneous Teachers for 2D Molecular Property Prediction]()
+[Learn Only What Helps: Task-Prioritized Distillation from Heterogeneous Teachers for 2D Molecular Property Prediction](https://arxiv.org/abs/2612.41916)
 
-Yujie Zhong, Zhiyong Yang, Shilong Bao, **Zitai Wang**, Qianqian Xu, and Qingming Huang<br />*International Conference on Learning Representations* (**ICLR**), 2027. (Accepted) \| [\[Code\]](https://github.com/yuuu37/FORTE)
+Yujie Zhong, Zhiyong Yang, Shilong Bao, **Zitai Wang**, Qianqian Xu, and Qingming Huang<br />*International Conference on Learning Representations* (**ICLR**), 2027. (Accepted) \| [\[PDF\]](https://arxiv.org/pdf/2612.41916) \| [\[Code\]](https://github.com/yuuu37/FORTE)
 
 ## 2026
 
