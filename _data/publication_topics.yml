@@ -7,6 +7,10 @@
   tags:
     - "LLM"
     - "Metric Optimization"
+- id: 'SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents'
+  area: "Foundation Models"
+  tags:
+    - "LLM"
 - id: 'Dressed in Authority: Practical Black-Box Jailbreaking of MLLMs via Visual Trust Bias'
   area: "Foundation Models"
   tags:

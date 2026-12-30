@@ -253,6 +253,10 @@ My research interests include machine learning and data mining, with a particula
 
 **Zitai Wang**, Qianqian Xu, Cong Hua, Xi Chen, Zhiyong Yang, Xiaochun Cao, and Qingming Huang<br />*arXiv preprint* arXiv:2610.39356, 2026. \| [\[PDF\]](https://arxiv.org/pdf/2610.39356)
 
+[SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents](https://arxiv.org/abs/2612.45878)
+
+Dongze He, Qianqian Xu, **Zitai Wang**, Cong Hua, and Qingming Huang<br />*arXiv preprint* arXiv:2612.45878, 2026. \| [\[PDF\]](https://arxiv.org/pdf/2612.45878)
+
 [Dressed in Authority: Practical Black-Box Jailbreaking of MLLMs via Visual Trust Bias](https://arxiv.org/abs/2611.22292)
 
 Weihang Liu, Qianqian Xu, Yangbangyan Jiang, **Zitai Wang**, Zhipeng Yu, and Qingming Huang<br />*arXiv preprint* arXiv:2611.22292, 2026. \| [\[PDF\]](https://arxiv.org/pdf/2611.22292)
