@@ -239,7 +239,7 @@ My research interests include machine learning and data mining, with a particula
 [**Guanghui Wang (王广辉)**](https://ghwang-s.github.io/)
 : ICLR 2027, ICML 2026, **ICML 2025 (Oral)**
 
-**Yujie Zhong (钟玉杰)**
+[**Yujie Zhong (钟玉杰)**](https://scholar.google.com/citations?user=tdr6SCUAAAAJ)
 : ICLR 2027
 {: .student-list}
 
