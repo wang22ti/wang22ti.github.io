@@ -225,8 +225,14 @@
     }
 }
 
+.greedy-nav a,
+.theme-toggle__label,
 .sidebar .author__name,
-.page__content h1 {
+.visitor-map .visitor-map__title,
+.page__content h1,
+.page__content h2,
+.page__content h3,
+#bib-heading {
     font-family: Georgia, "Times New Roman", serif;
 }
 
