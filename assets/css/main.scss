@@ -448,32 +448,26 @@ html[data-theme="dark"] .news-box li > strong:first-child font {
         grid-template-columns: 11.75em minmax(0, 1fr);
         gap: 0.7em 1em;
         font-size: 0.9375rem;
-        white-space: nowrap;
 
         @include breakpoint($x-large) {
             font-size: 1rem;
         }
 
-        // Only the overflowing result scrolls. Names and shorter rows stay in place.
-        dd {
-            overflow-x: auto;
-            scrollbar-width: thin;
-            --list-bg: #fff;
-            background:
-                linear-gradient(var(--list-bg), var(--list-bg)) left / 14px 100% no-repeat local,
-                linear-gradient(var(--list-bg), var(--list-bg)) right / 14px 100% no-repeat local,
-                linear-gradient(to right, rgba(100, 122, 148, 0.2), transparent) left / 12px 100% no-repeat scroll,
-                linear-gradient(to left, rgba(100, 122, 148, 0.2), transparent) right / 12px 100% no-repeat scroll;
-
-            html[data-theme="dark"] & {
-                --list-bg: #17191c;
-            }
+        span[lang="zh"] {
+            font-size: 0.9em;
         }
 
-        span[lang="zh"] {
-            max-width: none;
-            font-size: 0.9em;
-            text-wrap: nowrap;
+        @media (max-width: 640px) {
+            grid-template-columns: minmax(0, 1fr);
+            row-gap: 0.15em;
+
+            dd {
+                grid-column: 1;
+            }
+
+            dt:not(:first-child) {
+                margin-top: 0.55em;
+            }
         }
     }
 }
