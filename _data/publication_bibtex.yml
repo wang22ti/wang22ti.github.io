@@ -9,6 +9,15 @@
     year      = {2026}
   }
 
+"SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents": |-
+  @article{he2026schemarua,
+    author    = {He, Dongze and Xu, Qianqian and Wang, Zitai and Hua, Cong and Huang, Qingming},
+    title     = {{SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents}},
+    journal   = {CoRR},
+    volume    = {abs/2612.45878},
+    year      = {2026}
+  }
+
 "Dressed in Authority: Practical Black-Box Jailbreaking of MLLMs via Visual Trust Bias": |-
   @article{liu2026authority,
     author    = {Liu, Weihang and Xu, Qianqian and Jiang, Yangbangyan and Wang, Zitai and Yu, Zhipeng and Huang, Qingming},
